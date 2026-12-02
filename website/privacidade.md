@@ -18,7 +18,7 @@ O que a app usa, o que fica no teu telemóvel e o que nunca fazemos.
 
 ## 1. Quem somos
 
-A Morada AO é uma app que dá a cada lugar em Angola um código de morada (Plus Code) a partir do GPS. Para qualquer questão sobre privacidade, escreve para [carlos@rasgadolabs.com](mailto:carlos@rasgadolabs.com).
+A Morada AO é uma app que dá a cada lugar em Angola um código de morada (Plus Code) a partir do GPS. Para qualquer questão sobre privacidade, escreve para [carlos@moradaao.com](mailto:carlos@moradaao.com).
 
 ## 2. Localização
 
@@ -52,7 +52,7 @@ Se deixares o teu email no site para seres avisado do lançamento, guardamo-lo n
 
 ## 7. Os teus direitos
 
-Nos termos da Lei n.º 22/11 de Proteção de Dados Pessoais de Angola, podes pedir para saber que dados temos sobre ti, corrigi-los ou apagá-los. Escreve para [carlos@rasgadolabs.com](mailto:carlos@rasgadolabs.com). Podes também desligar a localização da Morada AO a qualquer momento nas definições do telemóvel.
+Nos termos da Lei n.º 22/11 de Proteção de Dados Pessoais de Angola, podes pedir para saber que dados temos sobre ti, corrigi-los ou apagá-los. Escreve para [carlos@moradaao.com](mailto:carlos@moradaao.com). Podes também desligar a localização da Morada AO a qualquer momento nas definições do telemóvel.
 
 ## 8. Crianças
 

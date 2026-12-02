@@ -15,7 +15,7 @@ import { Fonts } from "@/constants/theme";
 import { track } from "@/lib/analytics";
 
 const SITE = "https://moradaao.com";
-const SUPPORT_EMAIL = "carlos@rasgadolabs.com";
+const SUPPORT_EMAIL = "carlos@moradaao.com";
 const NAVY = "#0D1A2A";
 const ORANGE = "#EA5D1E";
 const MONO = (Fonts as any)?.mono || "monospace";

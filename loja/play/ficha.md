@@ -38,7 +38,7 @@ Privacidade: https://moradaao.com/privacidade
 Mapas e navegação
 
 ## Contacto
-Email: carlos@rasgadolabs.com
+Email: carlos@moradaao.com
 Site: https://moradaao.com
 
 ## Gráficos

@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "description": "API do site moradaao.com: inscrição na lista de espera da app Morada AO e estado do serviço. Os códigos de morada (Plus Codes) são calculados no telemóvel e não têm API.",
     "contact": {
-      "email": "carlos@rasgadolabs.com",
+      "email": "carlos@moradaao.com",
       "url": "https://moradaao.com"
     }
   },

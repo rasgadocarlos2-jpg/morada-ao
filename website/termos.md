@@ -54,4 +54,4 @@ Podemos atualizar estes termos. A data no topo indica a última versão. Estes t
 
 ## 9. Contacto
 
-Dúvidas ou sugestões: [carlos@rasgadolabs.com](mailto:carlos@rasgadolabs.com).
+Dúvidas ou sugestões: [carlos@moradaao.com](mailto:carlos@moradaao.com).
