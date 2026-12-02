@@ -20,6 +20,8 @@ RESPOSTA CURTA
 
 Envia quatro coisas: o código completo do local (por exemplo 6F3M576Q+2Q3), o bairro e o município, um ponto de referência e o teu telemóvel.
 
+**A app Morada AO está em testes** e chega em breve ao Google Play e à App Store. Os passos deste guia descrevem a versão de testes. [Avisa-me quando sair](https://moradaao.com/#registo).
+
 ## 1. O código do local exato
 
 Sem nome de rua, a forma mais fiável de dizer onde é a tua porta é um código de localização. A Morada AO calcula um **Plus Code** a partir do GPS do telemóvel: um código de 11 caracteres que corresponde a uma área de cerca de 3 por 3 metros.
@@ -43,7 +45,7 @@ Para os últimos metros, uma chamada ainda resolve muita coisa. Põe o número c
 A minha morada: **6F3M576Q+2Q3**  
 Cazenga Popular, Cazenga, Luanda  
 Portão azul ao lado da escola primária  
-Tel.: +244 9XX XXX XXX
+Tel.: +244 9XX XXX XXX (o teu número)
 
 ## Antes de partilhar, confirma o pin
 
@@ -54,7 +56,7 @@ Tel.: +244 9XX XXX XXX
 
 ## Código completo ou curto?
 
-A app mostra em grande a forma curta, como +2Q3 Cazenga, porque é fácil de dizer e de lembrar. Mas a forma curta repete-se dentro do mesmo município. Para partilhar com quem não conhece a zona, usa sempre o código completo. A mensagem da app já o inclui.
+A app mostra em grande a forma curta, como +2Q3 Cazenga, porque é fácil de dizer e de lembrar. Mas a forma curta repete-se a cada cerca de 275 metros. Para partilhar com quem não conhece a zona, usa sempre o código completo. A mensagem da app já o inclui.
 
 ## Perguntas frequentes
 

@@ -20,6 +20,8 @@ RESPOSTA CURTA
 
 Angola não tem um código postal em uso. Num formulário, deixa o campo em branco se for opcional, põe sempre o teu telemóvel e indica o local exato com o bairro, um ponto de referência e o código de morada (Plus Code).
 
+**A app Morada AO está em testes** e chega em breve ao Google Play e à App Store. Os passos deste guia descrevem a versão de testes. [Avisa-me quando sair](https://moradaao.com/#registo).
+
 ## Angola tem código postal?
 
 Não. Em 2018 os Correios de Angola anunciaram, com o Ministério do Território, um projeto para criar o código de endereçamento postal, a começar por Luanda. Até à data deste artigo não encontrámos confirmação de que esteja em uso.
@@ -32,7 +34,7 @@ Um exemplo para uma casa no Cazenga, em Luanda:
 
 |  |  |
 | --- | --- |
-| Morada (linha 1) | Bairro, rua ou ponto de referência. Ex.: *Cazenga Popular, perto da escola X* |
+| Morada (linha 1) | Bairro, rua ou ponto de referência. Ex.: *Cazenga Popular, perto da escola primária* |
 | Morada (linha 2) | O código completo: 6F3M576Q+2Q3 |
 | Cidade / Município | Cazenga |
 | Província / Estado | Luanda |
@@ -45,7 +47,7 @@ Um exemplo para uma casa no Cazenga, em Luanda:
 
 ## Põe sempre o telemóvel e o email
 
-Segundo as regras de envio do serviço postal dos Estados Unidos (USPS) para Angola, os Correios de Angola pedem que a declaração de alfândega leve o telemóvel e o email de quem recebe. Na prática, é muitas vezes por telefone que avisam que a encomenda chegou.
+Segundo as regras de envio do serviço postal dos Estados Unidos (USPS) para Angola, consultadas em novembro de 2026, os Correios de Angola pedem que a declaração de alfândega leve o telemóvel e o email de quem recebe. Na prática, é muitas vezes por telefone que avisam que a encomenda chegou.
 
 ## Como indicar o local exato
 
@@ -57,7 +59,7 @@ O código postal, onde existe, só diz a zona. Para o estafeta chegar à porta, 
 
 Quem recebe a morada cola o código na pesquisa do Google Maps e vê o ponto exato.
 
-Usa o código completo, não a forma curta (+2Q3 Cazenga). A forma curta repete-se a cada poucas centenas de metros e só funciona para quem já sabe a zona.
+Usa o código completo, não a forma curta (+2Q3 Cazenga). A forma curta repete-se a cada cerca de 275 metros, por isso não serve para pesquisar no mapa.
 
 ## Perguntas frequentes
 
@@ -79,9 +81,9 @@ Não. Um código postal identifica uma zona de distribuição. Um Plus Code, com
 
 ## Fontes
 
-- [Observador (2018): Angola com código postal até ao final do ano](https://observador.pt/2018/01/29/angola-com-codigo-postal-ate-final-do-ano/)
-- [Ver Angola (2018): Angola com Código de Endereçamento Postal até ao final do ano](https://www.verangola.net/va/pt/012018/Telecomunicacoes/10895/Angola-com-C%C3%B3digo-de-Endere%C3%A7amento-Postal-at%C3%A9-ao-final-do-ano.htm)
-- [USPS: Country Conditions for Mailing — Angola](https://pe.usps.com/text/imm/ab_005.htm)
+- [Observador, janeiro de 2018: Angola com código postal até ao final do ano](https://observador.pt/2018/01/29/angola-com-codigo-postal-ate-final-do-ano/)
+- [Ver Angola, janeiro de 2018: Angola com Código de Endereçamento Postal até ao final do ano](https://www.verangola.net/va/pt/012018/Telecomunicacoes/10895/Angola-com-C%C3%B3digo-de-Endere%C3%A7amento-Postal-at%C3%A9-ao-final-do-ano.htm)
+- [USPS, regras de envio para Angola (consultado em novembro de 2026)](https://pe.usps.com/text/imm/ab_005.htm)
 - [Google: Plus Codes](https://maps.google.com/pluscodes/)
 
 ## Uma morada para cada lugar.

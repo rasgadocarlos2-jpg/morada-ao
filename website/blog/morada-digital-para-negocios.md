@@ -20,6 +20,8 @@ RESPOSTA CURTA
 
 Gera o código completo da porta do teu negócio e põe-no em todo o lado onde os clientes procuram a morada: cartão de visita, perfil do Instagram, WhatsApp Business, Google Maps e a montra. Junta sempre o bairro e uma referência.
 
+**A app Morada AO está em testes** e chega em breve ao Google Play e à App Store. Os passos deste guia descrevem a versão de testes. [Avisa-me quando sair](https://moradaao.com/#registo).
+
 ## 1. Gera o código certo
 
 Abre a Morada AO à porta do negócio, não no escritório dos fundos nem no parque. Confirma que o pin está na entrada e guarda a morada. É esse código que vais usar em todo o lado.
@@ -38,7 +40,7 @@ Abre a Morada AO à porta do negócio, não no escritório dos fundos nem no par
 
 Grava esta resposta rápida no WhatsApp Business:
 
-Estamos em **6F3M576Q+2Q3** (Cazenga Popular, Cazenga). Cola o código no Google Maps ou toca no link: [link da Morada AO]. Ficamos ao lado da escola primária, portão azul.
+Estamos em **6F3M576Q+2Q3** (Cazenga Popular, Cazenga). Cola o código na pesquisa do Google Maps para ver o caminho. Ficamos ao lado da escola primária, portão azul.
 
 ## 4. Para quem faz entregas
 

@@ -20,6 +20,8 @@ RESPOSTA CURTA
 
 Um Plus Code é um código aberto, criado pela Google, que identifica um ponto do mundo a partir da latitude e da longitude. Com 11 caracteres, como 6F3M576Q+2Q3, corresponde a uma área de cerca de 3 por 3 metros. Para o abrir, cola-o na pesquisa do Google Maps.
 
+**A app Morada AO está em testes** e chega em breve ao Google Play e à App Store. Os passos deste guia descrevem a versão de testes. [Avisa-me quando sair](https://moradaao.com/#registo).
+
 ## Como se lê um Plus Code
 
 O código divide o mundo numa grelha cada vez mais fina. Cada par de caracteres aproxima mais o ponto:

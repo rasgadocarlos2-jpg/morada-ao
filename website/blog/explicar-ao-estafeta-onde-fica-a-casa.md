@@ -20,12 +20,14 @@ RESPOSTA CURTA
 
 Envia, antes de a pessoa sair, uma mensagem com o código completo do sítio, o bairro, uma referência que se veja da rua e o teu telefone. Quem conduz abre o código no Google Maps e só liga para os últimos metros.
 
+**A app Morada AO está em testes** e chega em breve ao Google Play e à App Store. Os passos deste guia descrevem a versão de testes. [Avisa-me quando sair](https://moradaao.com/#registo).
+
 ## A mensagem que funciona
 
 Olá, a morada é **6F3M576Q+2Q3**  
 Cazenga Popular, Cazenga  
 Portão azul ao lado da escola primária  
-Se precisar, liga: +244 9XX XXX XXX
+Se precisar, liga: +244 9XX XXX XXX (o teu número)
 
 Na Morada AO, o botão **Partilhar morada** já junta o código, o bairro e um link para o Google Maps. Só tens de acrescentar a referência e o telefone, se quiseres.
 

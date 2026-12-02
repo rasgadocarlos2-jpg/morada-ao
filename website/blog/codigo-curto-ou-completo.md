@@ -20,6 +20,8 @@ RESPOSTA CURTA
 
 Para partilhar por mensagem, escrever num formulário ou imprimir, usa sempre o código completo, como 6F3M576Q+2Q3. O código curto, como +2Q3 Cazenga, é mais fácil de dizer, mas repete-se a cada cerca de 275 metros e só funciona com o nome da zona certa.
 
+**A app Morada AO está em testes** e chega em breve ao Google Play e à App Store. Os passos deste guia descrevem a versão de testes. [Avisa-me quando sair](https://moradaao.com/#registo).
+
 ## Qual é a diferença
 
 |  |  |
@@ -31,7 +33,7 @@ Para partilhar por mensagem, escrever num formulário ou imprimir, usa sempre o 
 
 Os primeiros oito caracteres do código completo indicam um quarteirão com cerca de 275 metros de lado. O código curto deixa essa parte de fora e mantém só o que vem depois do +. Por isso, o mesmo +2Q3 existe em todos os quarteirões: no seguinte, no outro a seguir, e assim por diante.
 
-O nome da zona (*Cazenga*) ajuda o Google Maps a adivinhar qual é. Mas se o município for grande ou o nome for ambíguo, o ponto pode aparecer no quarteirão errado.
+Por isso o código curto não serve para pesquisar no mapa: o Google Maps só o consegue encontrar se o nome da zona apontar para menos de cerca de 140 metros do sítio, o que quase nunca acontece. O próprio Google, quando encurta um código, tira só 4 caracteres (por exemplo 576Q+2Q3 Cazenga).
 
 ## Quando usar cada um
 
@@ -44,7 +46,7 @@ A Morada AO mostra o curto em grande porque é mais fácil de ler, mas o botão 
 
 Posso converter um código curto em completo?
 
-Sim, se souberes a zona. Escreve o código curto e o nome do sítio no Google Maps, confirma no mapa e copia o código completo que aparece nos detalhes.
+Só se souberes o quarteirão exato. Com o nome da zona apenas, não há forma segura de saber qual dos quarteirões é. Pede sempre o código completo.
 
 O código completo é sempre o mesmo para a minha casa?
 

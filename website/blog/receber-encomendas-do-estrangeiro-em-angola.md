@@ -1,4 +1,4 @@
-# Receber encomendas do estrangeiro em Angola: morada e cuidados | Morada AO
+# Encomendas do estrangeiro em Angola | Morada AO
 
 > Sem código postal, a morada para encomendas internacionais tem de ser clara e ter telefone e email. Vê como preencher e o que confirmar antes de comprar.
 
@@ -19,6 +19,8 @@ EQUIPA MORADA AO · 21 DE NOVEMBRO DE 2026
 RESPOSTA CURTA
 
 Antes de comprar, confirma se a loja envia para Angola e com que transportadora. Na morada, põe o bairro, o município, a província, uma referência e o código completo do local, e indica sempre o teu telemóvel e o teu email. Acompanha o envio pelo número de seguimento.
+
+**A app Morada AO está em testes** e chega em breve ao Google Play e à App Store. Os passos deste guia descrevem a versão de testes. [Avisa-me quando sair](https://moradaao.com/#registo).
 
 ## 1. Confirma antes de pagar
 
@@ -45,7 +47,7 @@ As encomendas que entram no país podem pagar direitos e taxas. Em Angola, a alf
 
 ## 5. Acompanha e atende o telefone
 
-Segue o envio pelo número de seguimento e atende chamadas de números que não conheces nos dias em que a encomenda deve chegar. Muitas vezes é assim que te avisam para ir buscá-la ou combinar a entrega.
+Segue o envio pelo número de seguimento e atende chamadas de números que não conheces nos dias em que a encomenda deve chegar. É por esses contactos que te podem avisar para ir buscá-la ou combinar a entrega.
 
 ## Perguntas frequentes
 

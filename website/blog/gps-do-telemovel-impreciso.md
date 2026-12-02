@@ -1,4 +1,4 @@
-# GPS do telemóvel impreciso: porquê e como melhorar | Morada AO
+# GPS impreciso: como melhorar a precisão | Morada AO
 
 > Dentro de casa, entre prédios ou com a localização aproximada, o GPS pode errar dezenas de metros. Vê como melhorar a precisão antes de partilhar a morada.
 
@@ -19,6 +19,8 @@ EQUIPA MORADA AO · 21 DE NOVEMBRO DE 2026
 RESPOSTA CURTA
 
 O GPS erra mais dentro de casa, entre prédios altos e quando a localização do telemóvel está em modo aproximado. Para melhorar: ativa a localização exata, vai para um sítio aberto, espera uns segundos e confirma o pin no mapa antes de partilhar.
+
+**A app Morada AO está em testes** e chega em breve ao Google Play e à App Store. Os passos deste guia descrevem a versão de testes. [Avisa-me quando sair](https://moradaao.com/#registo).
 
 ## Porque o GPS falha
 
@@ -48,7 +50,7 @@ A Morada AO avisa quando a localização está em modo aproximado e tem um atalh
 
 ## O que significa “±6 m”
 
-É a margem de erro que o telemóvel estima: o ponto real deve estar dentro desse raio. Abaixo de 10 metros chega para uma entrega. Acima de 25 metros vale a pena melhorar a leitura ou acertar o pin à mão.
+É a margem de erro que o telemóvel estima: o ponto real deve estar dentro desse raio. A Morada AO considera boa uma leitura até 10 metros e avisa quando passa dos 25 metros; nesse caso vale a pena melhorar a leitura ou acertar o pin à mão.
 
 ## Perguntas frequentes
 
