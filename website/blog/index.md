@@ -46,7 +46,31 @@ Sem código postal, a morada para encomendas internacionais tem de ser clara e t
 
 ## Código curto ou código completo: qual partilhar
 
-O código curto (+2Q3 Cazenga) é fácil de dizer; o completo (6F3M576Q+2Q3) funciona em qualquer lado. Vê quando usar cada um.](https://moradaao.com/blog/codigo-curto-ou-completo)
+O código curto (+2Q3 Cazenga) é fácil de dizer; o completo (6F3M576Q+2Q3) funciona em qualquer lado. Vê quando usar cada um.](https://moradaao.com/blog/codigo-curto-ou-completo)[GUIA · 2 DE DEZEMBRO DE 2026
+
+## Coordenadas GPS ou Plus Code: qual usar em Angola
+
+Latitude e longitude ou Plus Code? Vê qual é mais fácil de enviar, ditar e confirmar em Angola, e como passar de um para o outro no Google Maps.](https://moradaao.com/blog/coordenadas-gps-ou-plus-code)[GUIA · 2 DE DEZEMBRO DE 2026
+
+## Morada para técnico ao domicílio sem nome de rua
+
+Canalizador ou eletricista a casa? Diz-lhe onde fica a porta, mesmo sem nome de rua: o que enviar ao marcar e o que preparar para o dia.](https://moradaao.com/blog/morada-para-tecnico-ao-domicilio)[GUIA · 2 DE DEZEMBRO DE 2026
+
+## Entrega de comida sem nome de rua em Angola
+
+Pedir comida num bairro sem nome de rua? Onde pôr o código no pedido, como confirmar o pin antes de pagar e o que fazer se o estafeta ligar.](https://moradaao.com/blog/entrega-de-comida-sem-nome-de-rua)[GUIA · 2 DE DEZEMBRO DE 2026
+
+## Chegar a um hotel em Angola sem nome de rua
+
+Vais para um hotel ou casa de hóspedes sem nome de rua? Pede o código da entrada antes da viagem e mostra-o ao taxista à chegada.](https://moradaao.com/blog/chegar-a-hotel-sem-nome-de-rua)[GUIA · 2 DE DEZEMBRO DE 2026
+
+## Como partilhar a localização pelo WhatsApp em Angola
+
+Localização atual ou em tempo real no WhatsApp: quando usar cada uma, quando parar a partilha e porque juntar o código da tua porta.](https://moradaao.com/blog/partilhar-localizacao-whatsapp)[GUIA · 2 DE DEZEMBRO DE 2026
+
+## Morada para documentos oficiais em Angola
+
+O formulário pede morada e a tua rua não tem nome? Vê a diferença entre morada registada e local exato e porque deves confirmar com a entidade.](https://moradaao.com/blog/morada-para-documentos-oficiais-angola)
 
 ## Uma morada para cada lugar.
 
