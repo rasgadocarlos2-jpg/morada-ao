@@ -48,3 +48,4 @@ google-play-service-account.json
 
 # EAS local
 .easignore.local
+loja/build/
