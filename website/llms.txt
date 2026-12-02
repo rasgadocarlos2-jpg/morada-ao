@@ -28,3 +28,9 @@
 - [Código curto ou código completo: qual partilhar](https://moradaao.com/blog/codigo-curto-ou-completo): O código curto (+2Q3 Cazenga) é fácil de dizer; o completo (6F3M576Q+2Q3) funciona em qualquer lado. Vê quando usar cada um.
 - [Política de privacidade](https://moradaao.com/privacidade)
 - [Termos de uso](https://moradaao.com/termos)
+
+## Para agentes
+
+- [OpenAPI](https://moradaao.com/openapi.json): inscrição na lista de espera (POST /api/registo) e estado (GET /api/estado).
+- [Skill Morada AO](https://moradaao.com/.well-known/agent-skills/morada-ao/SKILL.md): como ler, criar e partilhar códigos de morada.
+- Todas as páginas existem em Markdown: pede com `Accept: text/markdown` ou acrescenta `.md` ao caminho (ex.: https://moradaao.com/index.md).

@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 # Motores de pesquisa e assistentes de IA podem ler e citar o site.
 User-agent: Googlebot
@@ -18,5 +19,7 @@ User-agent: Applebot
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://moradaao.com/sitemap.xml
+Agentmap: https://moradaao.com/.well-known/ai-catalog.json

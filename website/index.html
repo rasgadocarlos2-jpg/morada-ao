@@ -460,6 +460,9 @@ a { color: inherit; text-decoration: none; }
 ::selection { background: var(--orange); color: #FFF; }
 *:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
 </style>
+<link rel="alternate" type="text/markdown" href="/index.md">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json">
 </head>
 <body>
 
@@ -513,10 +516,10 @@ a { color: inherit; text-decoration: none; }
             </span>
           </a>
         </div>
-        <form class="registo" id="registo" novalidate>
+        <form class="registo" id="registo" novalidate toolname="registar_lista_espera" tooldescription="Inscreve um email na lista de espera para ser avisado quando a app Morada AO sair na App Store e no Google Play. Usar só com o consentimento da pessoa.">
           <label class="registo-label" for="email-hero">Avisa-me no lançamento</label>
           <div class="registo-linha">
-            <input id="email-hero" type="email" name="email" placeholder="o-teu@email.com" autocomplete="email" required>
+            <input id="email-hero" type="email" name="email" toolparamdescription="Email da pessoa que quer ser avisada do lançamento" placeholder="o-teu@email.com" autocomplete="email" required>
             <input type="text" name="empresa" class="registo-isco" tabindex="-1" autocomplete="off" aria-hidden="true">
             <button type="submit">Avisar-me</button>
           </div>
@@ -749,5 +752,41 @@ document.querySelectorAll('.registo').forEach(function (form) {
 });
 </script>
 
+<script>
+// WebMCP: ferramentas que agentes de IA podem usar neste site.
+(function () {
+  var mc = document.modelContext || navigator.modelContext;
+  if (!mc || !mc.registerTool) return;
+  var A = '23456789CFGHJMPQRVWX';
+  function codigo(lat, lng) {
+    lat = Math.min(90, Math.max(-90, lat)); if (lat === 90) lat -= 1e-9;
+    lng = ((lng + 180) % 360 + 360) % 360 - 180;
+    var la = Math.floor(Math.round((lat + 90) * 40000 * 1e6) / 1e6);
+    var lo = Math.floor(Math.round((lng + 180) * 32000 * 1e6) / 1e6);
+    var g = A[(la % 5) * 4 + (lo % 4)]; la = Math.floor(la / 5); lo = Math.floor(lo / 4);
+    var s = '';
+    for (var i = 0; i < 5; i++) { s = A[la % 20] + A[lo % 20] + s; la = Math.floor(la / 20); lo = Math.floor(lo / 20); }
+    return s.slice(0, 8) + '+' + s.slice(8) + g;
+  }
+  var ctl = new AbortController();
+  mc.registerTool({
+    name: 'converter_coordenadas_em_codigo',
+    description: 'Converte latitude e longitude no código de morada da Morada AO (Plus Code de 11 caracteres, cerca de 3 × 3 metros) e devolve um link para o abrir no Google Maps.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        latitude: { type: 'number', minimum: -90, maximum: 90, description: 'Latitude em graus decimais, ex.: -8.83894' },
+        longitude: { type: 'number', minimum: -180, maximum: 180, description: 'Longitude em graus decimais, ex.: 13.28796' }
+      },
+      required: ['latitude', 'longitude']
+    },
+    execute: async function (args) {
+      var c = codigo(Number(args.latitude), Number(args.longitude));
+      return { content: [{ type: 'text', text: JSON.stringify({ codigo: c, google_maps: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(c) }) }] };
+    }
+  }, { signal: ctl.signal });
+  window.addEventListener('pagehide', function () { ctl.abort(); });
+})();
+</script>
 </body>
 </html>

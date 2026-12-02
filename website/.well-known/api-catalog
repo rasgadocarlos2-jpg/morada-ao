@@ -1,0 +1,25 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://moradaao.com/api",
+      "service-desc": [
+        {
+          "href": "https://moradaao.com/openapi.json",
+          "type": "application/vnd.oai.openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://moradaao.com/llms.txt",
+          "type": "text/markdown"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://moradaao.com/api/estado",
+          "type": "application/health+json"
+        }
+      ]
+    }
+  ]
+}

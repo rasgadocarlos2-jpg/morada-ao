@@ -1,0 +1,92 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Morada AO — API pública",
+    "version": "1.0.0",
+    "description": "API do site moradaao.com: inscrição na lista de espera da app Morada AO e estado do serviço. Os códigos de morada (Plus Codes) são calculados no telemóvel e não têm API.",
+    "contact": {
+      "email": "carlos@rasgadolabs.com",
+      "url": "https://moradaao.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://moradaao.com"
+    }
+  ],
+  "paths": {
+    "/api/registo": {
+      "post": {
+        "operationId": "registarListaEspera",
+        "summary": "Inscrever um email na lista de espera do lançamento da app",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "email"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email",
+                    "maxLength": 254,
+                    "description": "Email da pessoa que quer ser avisada do lançamento. Só com o consentimento dela."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Inscrito (ou já estava inscrito)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Email inválido"
+          },
+          "502": {
+            "description": "Não foi possível registar"
+          }
+        }
+      }
+    },
+    "/api/estado": {
+      "get": {
+        "operationId": "estado",
+        "summary": "Estado do serviço",
+        "responses": {
+          "200": {
+            "description": "Serviço disponível",
+            "content": {
+              "application/health+json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

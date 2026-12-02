@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "morada-ao",
+      "type": "skill-md",
+      "description": "Ler, criar e partilhar códigos de morada da Morada AO (Plus Codes) em Angola, e inscrever na lista de espera da app.",
+      "url": "https://moradaao.com/.well-known/agent-skills/morada-ao/SKILL.md",
+      "digest": "sha256:7bf9661a297cc816492e005595d86c6e8c09a727e8ee2bc0ab0cfa04c9040c8b"
+    }
+  ]
+}

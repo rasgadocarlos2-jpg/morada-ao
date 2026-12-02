@@ -1,0 +1,45 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Morada AO",
+    "identifier": "did:web:moradaao.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:moradaao.com:api:publica",
+      "displayName": "API pública da Morada AO",
+      "description": "Inscrição na lista de espera da app e estado do serviço.",
+      "type": "application/vnd.oai.openapi+json",
+      "url": "https://moradaao.com/openapi.json",
+      "representativeQueries": [
+        "inscrever-me para ser avisado quando a app Morada AO sair",
+        "lista de espera da app Morada AO",
+        "a Morada AO está disponível"
+      ]
+    },
+    {
+      "identifier": "urn:air:moradaao.com:skill:morada-ao",
+      "displayName": "Skill Morada AO",
+      "description": "Como ler, criar e partilhar códigos de morada (Plus Codes) em Angola.",
+      "type": "text/markdown",
+      "url": "https://moradaao.com/.well-known/agent-skills/morada-ao/SKILL.md",
+      "representativeQueries": [
+        "como partilhar a minha localização em Angola sem nome de rua",
+        "converter coordenadas num Plus Code",
+        "abrir 6F3M576Q+C5G no Google Maps",
+        "qual é o código postal de Angola"
+      ]
+    },
+    {
+      "identifier": "urn:air:moradaao.com:docs:llms",
+      "displayName": "Morada AO — resumo para modelos de linguagem",
+      "type": "text/markdown",
+      "url": "https://moradaao.com/llms.txt",
+      "representativeQueries": [
+        "o que é a Morada AO",
+        "morada digital em Angola",
+        "como funciona o código de morada da Morada AO"
+      ]
+    }
+  ]
+}
