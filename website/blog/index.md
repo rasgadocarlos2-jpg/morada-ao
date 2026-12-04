@@ -70,7 +70,11 @@ Localização atual ou em tempo real no WhatsApp: quando usar cada uma, quando p
 
 ## Morada para documentos oficiais em Angola
 
-O formulário pede morada e a tua rua não tem nome? Vê a diferença entre morada registada e local exato e porque deves confirmar com a entidade.](https://moradaao.com/blog/morada-para-documentos-oficiais-angola)
+O formulário pede morada e a tua rua não tem nome? Vê a diferença entre morada registada e local exato e porque deves confirmar com a entidade.](https://moradaao.com/blog/morada-para-documentos-oficiais-angola)[GUIA · 4 DE DEZEMBRO DE 2026
+
+## Morada AO, what3words ou Plus Code: qual usar
+
+Três formas de indicar um sítio sem nome de rua em Angola. Vê o que cada uma faz, onde abre e quando usar cada uma, numa comparação lado a lado.](https://moradaao.com/blog/morada-ao-what3words-ou-plus-code)
 
 ## Uma morada para cada lugar.
 

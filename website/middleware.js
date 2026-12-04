@@ -1,7 +1,7 @@
 // Negociação de conteúdo para agentes: com "Accept: text/markdown" devolve a
 // versão Markdown da página. Os browsers continuam a receber HTML.
 export const config = {
-  matcher: ['/', '/privacidade', '/termos', '/blog', '/blog/:slug*'],
+  matcher: ['/', '/privacidade', '/termos', '/empresas', '/en', '/en/:slug*', '/blog', '/blog/:slug*'],
 };
 
 export default async function middleware(request) {
@@ -10,7 +10,7 @@ export default async function middleware(request) {
 
   const url = new URL(request.url);
   const caminho = url.pathname.replace(/\/$/, '');
-  const md = caminho === '' ? '/index.md' : caminho === '/blog' ? '/blog/index.md' : `${caminho}.md`;
+  const md = caminho === '' ? '/index.md' : caminho === '/blog' || caminho === '/en' ? `${caminho}/index.md` : `${caminho}.md`;
 
   const resposta = await fetch(new URL(md, url.origin), { headers: { accept: 'text/plain' } });
   if (!resposta.ok) return;

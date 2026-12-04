@@ -32,6 +32,10 @@
 - [Chegar a um hotel em Angola sem nome de rua](https://moradaao.com/blog/chegar-a-hotel-sem-nome-de-rua): Vais para um hotel ou casa de hóspedes sem nome de rua? Pede o código da entrada antes da viagem e mostra-o ao taxista à chegada.
 - [Como partilhar a localização pelo WhatsApp em Angola](https://moradaao.com/blog/partilhar-localizacao-whatsapp): Localização atual ou em tempo real no WhatsApp: quando usar cada uma, quando parar a partilha e porque juntar o código da tua porta.
 - [Morada para documentos oficiais em Angola](https://moradaao.com/blog/morada-para-documentos-oficiais-angola): O formulário pede morada e a tua rua não tem nome? Vê a diferença entre morada registada e local exato e porque deves confirmar com a entidade.
+- [Morada AO, what3words ou Plus Code: qual usar](https://moradaao.com/blog/morada-ao-what3words-ou-plus-code): Três formas de indicar um sítio sem nome de rua em Angola. Vê o que cada uma faz, onde abre e quando usar cada uma, numa comparação lado a lado.
+- [Morada AO para empresas](https://moradaao.com/empresas): piloto sem custos para entregas, mobilidade, saúde e lojas.
+- [English: digital addresses for Angola](https://moradaao.com/en)
+- [English: how to give an address in Angola](https://moradaao.com/en/digital-address-angola)
 - [Política de privacidade](https://moradaao.com/privacidade)
 - [Termos de uso](https://moradaao.com/termos)
 
