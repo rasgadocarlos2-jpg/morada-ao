@@ -312,7 +312,7 @@ const styles = StyleSheet.create({
     fontFamily: (Fonts as any)?.mono || "monospace",
   },
   cardSub: { fontSize: 12, marginTop: 2, fontFamily: (Fonts as any)?.mono || "monospace" },
-  moreBtn: { width: 28, height: 44, alignItems: "center", justifyContent: "center" },
+  moreBtn: { width: 40, height: 44, alignItems: "center", justifyContent: "center", marginRight: -6 },
   shareBtn: {
     width: 44,
     height: 44,

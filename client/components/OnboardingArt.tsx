@@ -1,5 +1,6 @@
 import React from "react";
-import { View, StyleSheet, Image } from "react-native";
+import { View, StyleSheet } from "react-native";
+import Svg, { Path, Circle, G } from "react-native-svg";
 import { Feather } from "@expo/vector-icons";
 
 import { ThemedText } from "@/components/ThemedText";
@@ -27,11 +28,26 @@ export function OnboardingArt({ variant }: { variant: Variant }) {
     return (
       <View style={styles.frame}>
         <View style={styles.frameInner}>
-          <Image
-            source={require("../../assets/images/onboarding-map.png")}
-            style={styles.illustration}
-            resizeMode="contain"
-          />
+          {/* Ruas desenhadas e o pin no ponto exato */}
+          <Svg width={320} height={280} viewBox="0 0 320 280" style={StyleSheet.absoluteFill}>
+            <G stroke="rgba(255,255,255,0.10)" strokeWidth={10} strokeLinecap="round" fill="none">
+              <Path d="M-10 70 L330 40" />
+              <Path d="M-10 150 L330 125" />
+              <Path d="M60 -10 L95 290" />
+              <Path d="M200 -10 L230 290" />
+            </G>
+            <G stroke="rgba(255,255,255,0.05)" strokeWidth={5} fill="none">
+              <Path d="M-10 110 L330 85" />
+              <Path d="M130 -10 L160 290" />
+              <Path d="M270 -10 L300 290" />
+            </G>
+          </Svg>
+          <View style={styles.pinStack}>
+            <Svg width={44} height={56} viewBox="0 0 32 40">
+              <Path d="M16 1C8 1 2 7 2 15c0 10 14 24 14 24s14-14 14-24C30 7 24 1 16 1z" fill={C.primary} stroke="#FFFFFF" strokeWidth={2} />
+              <Circle cx={16} cy={15} r={5} fill="#FFFFFF" />
+            </Svg>
+          </View>
           <View style={styles.codeCard}>
             <Codigo grande />
             <View style={styles.badge}>
@@ -110,10 +126,10 @@ const styles = StyleSheet.create({
     overflow: "hidden",
     position: "relative",
   },
-  illustration: {
-    width: 170,
-    height: 135,
-    marginBottom: 118,
+  pinStack: {
+    position: "absolute",
+    top: 54,
+    alignItems: "center",
   },
   codeCard: {
     position: "absolute",

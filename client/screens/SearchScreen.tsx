@@ -29,7 +29,7 @@ import {
   MoradaResult,
 } from "@/lib/plusCodes";
 import { reverseGeocode, GeocodingResult } from "@/lib/geocoding";
-import { addRecent } from "@/lib/storage";
+import { addRecent, getRecents, getSavedAddresses } from "@/lib/storage";
 import { RootStackParamList } from "@/navigation/RootStackNavigator";
 import { track } from "@/lib/analytics";
 
@@ -48,6 +48,22 @@ export default function SearchScreen({ navigation }: Props) {
   const headerHeight = useHeaderHeight();
   const { theme, isDark } = useTheme();
   const [input, setInput] = useState("");
+  // Atalhos quando o campo está vazio: moradas guardadas e recentes.
+  const [atalhos, setAtalhos] = useState<{ fullCode: string; titulo: string; sub: string; icon: keyof typeof Feather.glyphMap }[]>([]);
+  useEffect(() => {
+    Promise.all([getSavedAddresses(), getRecents()]).then(([guardadas, recentes]) => {
+      const lista = [
+        ...guardadas.map((g) => ({ fullCode: g.fullCode, titulo: g.label, sub: g.fullCode, icon: "bookmark" as const })),
+        ...recentes.map((r) => ({
+          fullCode: r.fullCode,
+          titulo: r.shortCode && r.reference ? `${r.shortCode} ${r.reference}` : r.fullCode,
+          sub: r.fullCode,
+          icon: "clock" as const,
+        })),
+      ];
+      setAtalhos(lista.filter((x, i) => lista.findIndex((y) => y.fullCode === x.fullCode) === i).slice(0, 6));
+    });
+  }, []);
   const [geo, setGeo] = useState<GeocodingResult | null>(null);
   const [loadingGeo, setLoadingGeo] = useState(false);
 
@@ -172,7 +188,7 @@ export default function SearchScreen({ navigation }: Props) {
           <TextInput
             value={input}
             onChangeText={setInput}
-            placeholder="6F3M576Q+2Q3"
+            placeholder="Ex.: 6F3M576Q+C5G"
             placeholderTextColor={theme.textMuted}
             autoCapitalize="characters"
             autoCorrect={false}
@@ -245,6 +261,35 @@ export default function SearchScreen({ navigation }: Props) {
         </View>
       ) : null}
 
+      {!input && atalhos.length ? (
+        <View style={{ gap: 8 }}>
+          <ThemedText style={[styles.eyebrow, { color: theme.textSecondary, marginLeft: 4 }]}>
+            AS TUAS MORADAS
+          </ThemedText>
+          {atalhos.map((a) => (
+            <Pressable
+              key={a.fullCode}
+              onPress={() => setInput(a.fullCode)}
+              style={({ pressed }) => [
+                styles.atalho,
+                { backgroundColor: fieldBg, borderColor: theme.border, opacity: pressed ? 0.85 : 1 },
+              ]}
+            >
+              <View style={styles.atalhoIcon}>
+                <Feather name={a.icon} size={16} color="#FFFFFF" />
+              </View>
+              <View style={{ flex: 1 }}>
+                <ThemedText style={{ fontWeight: "700", fontSize: 15 }} numberOfLines={1}>
+                  {a.titulo}
+                </ThemedText>
+                <ThemedText style={{ fontFamily: MONO, fontSize: 12, color: theme.textSecondary }}>{a.sub}</ThemedText>
+              </View>
+              <Feather name="chevron-right" size={18} color={theme.textSecondary} />
+            </Pressable>
+          ))}
+        </View>
+      ) : null}
+
       <View style={{ flex: 1 }} />
       <ThemedText style={[styles.tip, { color: theme.textSecondary }]}>
         Recebeste um código pelo WhatsApp? Toca nele, copia e carrega em{" "}
@@ -284,6 +329,8 @@ const styles = StyleSheet.create({
     backgroundColor: NAVY,
   },
   pasteText: { color: "#FFFFFF", fontWeight: "700", fontSize: 14 },
+  atalho: { flexDirection: "row", alignItems: "center", gap: 12, borderWidth: 1, borderRadius: 16, padding: 12 },
+  atalhoIcon: { width: 36, height: 36, borderRadius: 10, backgroundColor: NAVY, alignItems: "center", justifyContent: "center" },
   errorRow: { flexDirection: "row", alignItems: "center", gap: 6, marginTop: -4 },
   errorText: { fontSize: 13, flex: 1 },
 

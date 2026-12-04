@@ -10,6 +10,7 @@ import {
   Alert,
   Linking,
   ScrollView,
+  useWindowDimensions,
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import * as Location from "expo-location";
@@ -26,6 +27,7 @@ import { captureRef } from "react-native-view-shot";
 import { ThemedText } from "@/components/ThemedText";
 import { MapViewComponent, MapViewRef } from "@/components/MapViewComponent";
 import { ShareCard } from "@/components/ShareCard";
+import { SharePreview } from "@/components/SharePreview";
 import { SaveAddressModal } from "@/components/SaveAddressModal";
 import { useTheme } from "@/hooks/useTheme";
 import { Fonts } from "@/constants/theme";
@@ -39,6 +41,7 @@ import {
   setLastLocation,
   saveAddress,
   getAddressByPreset,
+  getSavedAddresses,
   getRecents,
   addRecent,
   RecentAddress,
@@ -83,6 +86,8 @@ interface Props {
 export default function MapScreen({ navigation, route }: Props) {
   const insets = useSafeAreaInsets();
   const { theme, isDark } = useTheme();
+  // Telemóveis pequenos: cartão mais baixo para o mapa continuar visível.
+  const compact = useWindowDimensions().height < 720;
   const mapRef = useRef<MapViewRef>(null);
   const cardRef = useRef<any>(null);
   const watchRef = useRef<Location.LocationSubscription | null>(null);
@@ -106,17 +111,21 @@ export default function MapScreen({ navigation, route }: Props) {
   const [savedHome, setSavedHome] = useState<SavedAddress | null>(null);
   const [savedWork, setSavedWork] = useState<SavedAddress | null>(null);
   const [saveOpen, setSaveOpen] = useState(false);
+  const [previewOpen, setPreviewOpen] = useState(false);
+  const [allSaved, setAllSaved] = useState<SavedAddress[]>([]);
 
   const handleSheetLayout = useCallback((e: LayoutChangeEvent) => {
     setSheetHeight(e.nativeEvent.layout.height);
   }, []);
 
   const loadLists = useCallback(async () => {
-    const [home, work, rec] = await Promise.all([
+    const [home, work, rec, all] = await Promise.all([
       getAddressByPreset("home"),
       getAddressByPreset("work"),
       getRecents(),
+      getSavedAddresses(),
     ]);
+    setAllSaved(all);
     setSavedHome(home);
     setSavedWork(work);
     setRecents(rec);
@@ -314,12 +323,9 @@ export default function MapScreen({ navigation, route }: Props) {
 
   const openShareMenu = () => {
     if (!morada) return;
-    if (Platform.OS === "web") return handleShareText();
-    Alert.alert("Partilhar morada", "Escolhe o formato", [
-      { text: "Como texto", onPress: handleShareText },
-      { text: "Como cartão (imagem)", onPress: handleShareImage },
-      { text: "Cancelar", style: "cancel" },
-    ]);
+    Haptics.selectionAsync();
+    track("share_preview_opened");
+    setPreviewOpen(true);
   };
 
   const handleOpenMaps = () => {
@@ -352,11 +358,20 @@ export default function MapScreen({ navigation, route }: Props) {
     await goTo(r.latitude, r.longitude);
   };
 
-  const handleSave = async ({ preset, label }: { preset: SavedAddressPreset; label: string }) => {
+  const handleSave = async ({
+    preset,
+    label,
+    referencia,
+  }: {
+    preset: SavedAddressPreset;
+    label: string;
+    referencia?: string;
+  }) => {
     if (!morada) return;
     await saveAddress({
       preset,
       label,
+      referencia,
       fullCode: morada.fullCode,
       shortCode: morada.shortCode,
       reference: morada.reference,
@@ -377,6 +392,18 @@ export default function MapScreen({ navigation, route }: Props) {
   const addressWords = [geocoding?.bairro, geocoding?.municipio, geocoding?.provincia]
     .filter((v, i, a): v is string => !!v && a.indexOf(v) === i)
     .join(" · ");
+
+  // Dados do cartão de partilha: usa o nome e a referência se o sítio estiver guardado.
+  const guardado = morada ? allSaved.find((a) => a.fullCode === morada.fullCode) : undefined;
+  const cardInfo = morada
+    ? {
+        fullCode: morada.fullCode,
+        eyebrow: guardado ? "A MORADA DE" : "A MINHA MORADA",
+        title: guardado?.label || geocoding?.bairro || geocoding?.municipio || "A minha morada",
+        words: addressWords || undefined,
+        referencia: guardado?.referencia,
+      }
+    : null;
 
   const accuracyLabel = pinMoved
     ? "Ajustado à mão"
@@ -553,23 +580,23 @@ export default function MapScreen({ navigation, route }: Props) {
               </View>
             </View>
 
-            <ThemedText style={styles.bigCode} numberOfLines={1} adjustsFontSizeToFit>
+            <ThemedText style={[styles.bigCode, compact && styles.bigCodeCompact]} numberOfLines={1} adjustsFontSizeToFit>
               {shortLabel ? (
                 <>
-                  <ThemedText style={[styles.bigCode, { color: ORANGE_LIGHT }]}>+</ThemedText>
+                  <ThemedText style={[styles.bigCode, compact && styles.bigCodeCompact, { color: ORANGE_LIGHT }]}>+</ThemedText>
                   {shortLabel.code} {shortLabel.ref}
                 </>
               ) : (
                 morada.fullCode
               )}
             </ThemedText>
-            {addressWords ? (
+            {addressWords && !compact ? (
               <ThemedText style={styles.words} numberOfLines={1}>
                 {addressWords}
               </ThemedText>
             ) : null}
 
-            <Pressable onPress={handleCopyFullCode} style={styles.fullBox}>
+            <Pressable onPress={handleCopyFullCode} style={[styles.fullBox, compact && { marginTop: 12, paddingVertical: 8 }]}>
               <View style={{ flex: 1 }}>
                 <ThemedText style={styles.fullLabel} numberOfLines={1}>
                   CÓDIGO COMPLETO · FUNCIONA SEMPRE
@@ -582,9 +609,8 @@ export default function MapScreen({ navigation, route }: Props) {
             </Pressable>
 
             <Pressable
-              style={({ pressed }) => [styles.shareBtn, pressed && { opacity: 0.9 }]}
+              style={({ pressed }) => [styles.shareBtn, compact && { height: 48, marginTop: 12 }, pressed && { opacity: 0.9 }]}
               onPress={openShareMenu}
-              onLongPress={handleShareImage}
               disabled={isSharing}
             >
               {isSharing ? (
@@ -596,9 +622,9 @@ export default function MapScreen({ navigation, route }: Props) {
             </Pressable>
 
             <View style={styles.tiles}>
-              <Tile icon="bookmark" label="Guardar" onPress={() => setSaveOpen(true)} />
-              <Tile icon="search" label="Procurar" onPress={() => navigation.navigate("Search")} />
-              <Tile icon="map" label="Abrir no Maps" onPress={handleOpenMaps} />
+              <Tile compact={compact} icon="bookmark" label="Guardar" onPress={() => setSaveOpen(true)} />
+              <Tile compact={compact} icon="search" label="Procurar" onPress={() => navigation.navigate("Search")} />
+              <Tile compact={compact} icon="map" label={compact ? "Maps" : "Abrir no Maps"} onPress={handleOpenMaps} />
             </View>
           </View>
         ) : null}
@@ -606,14 +632,26 @@ export default function MapScreen({ navigation, route }: Props) {
 
       {morada ? (
         <View style={styles.offscreen} pointerEvents="none">
-          <ShareCard
-            ref={cardRef}
-            fullCode={morada.fullCode}
-            shortCode={morada.shortCode}
-            reference={morada.reference}
-          />
+          <ShareCard ref={cardRef} {...cardInfo!} />
         </View>
       ) : null}
+
+      <SharePreview
+        visible={previewOpen}
+        card={cardInfo}
+        busy={isSharing}
+        onClose={() => setPreviewOpen(false)}
+        onSendImage={async () => {
+          await handleShareImage();
+          setPreviewOpen(false);
+        }}
+        onSendText={async () => {
+          // Abre a partilha com a pré-visualização ainda aberta; fechá-la antes
+          // faz o telemóvel ignorar o pedido enquanto a janela se fecha.
+          await handleShareText();
+          setPreviewOpen(false);
+        }}
+      />
 
       <SaveAddressModal
         visible={saveOpen}
@@ -766,18 +804,20 @@ function Tile({
   icon,
   label,
   onPress,
+  compact,
 }: {
   icon: keyof typeof Feather.glyphMap;
   label: string;
   onPress: () => void;
+  compact?: boolean;
 }) {
   return (
     <Pressable
       onPress={onPress}
-      style={({ pressed }) => [styles.tile, pressed && { backgroundColor: "#1C3249" }]}
+      style={({ pressed }) => [styles.tile, compact && styles.tileCompact, pressed && { backgroundColor: "#1C3249" }]}
     >
-      <Feather name={icon} size={18} color="#FFFFFF" />
-      <ThemedText style={styles.tileText}>{label}</ThemedText>
+      <Feather name={icon} size={compact ? 16 : 18} color="#FFFFFF" />
+      <ThemedText style={styles.tileText} numberOfLines={1} adjustsFontSizeToFit>{label}</ThemedText>
     </Pressable>
   );
 }
@@ -1015,7 +1055,9 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     gap: 6,
   },
-  tileText: { fontSize: 12, fontWeight: "600", color: "#FFFFFF" },
+  tileText: { fontSize: 13, fontWeight: "600", color: "#FFFFFF" },
+  tileCompact: { height: 48, flexDirection: "row", gap: 6 },
+  bigCodeCompact: { fontSize: 28, lineHeight: 34, marginTop: 6 },
 
   midCode: { fontFamily: MONO, fontWeight: "700", fontSize: 22, color: "#FFFFFF" },
   midSub: { fontFamily: MONO, fontSize: 12, color: WHITE_60, marginTop: 2 },

@@ -25,6 +25,8 @@ export interface SavedAddress {
   label: string;
   preset: SavedAddressPreset;
   createdAt: string;
+  /** O que se vê da rua, para quem chega (opcional). */
+  referencia?: string;
 }
 
 export async function getHasSeenOnboarding(): Promise<boolean> {

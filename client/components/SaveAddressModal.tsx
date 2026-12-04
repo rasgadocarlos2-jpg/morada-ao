@@ -43,7 +43,7 @@ const PRESETS: Preset[] = [
 interface Props {
   visible: boolean;
   onClose: () => void;
-  onSave: (data: { preset: SavedAddressPreset; label: string }) => void;
+  onSave: (data: { preset: SavedAddressPreset; label: string; referencia?: string }) => void;
   defaultLabel?: string;
 }
 
@@ -52,11 +52,13 @@ export function SaveAddressModal({ visible, onClose, onSave, defaultLabel }: Pro
   const { theme, isDark } = useTheme();
   const [preset, setPreset] = useState<SavedAddressPreset>("home");
   const [label, setLabel] = useState(defaultLabel ?? "Casa");
+  const [referencia, setReferencia] = useState("");
 
   useEffect(() => {
     if (visible) {
       setPreset("home");
       setLabel(defaultLabel ?? "Casa");
+      setReferencia("");
     }
   }, [visible, defaultLabel]);
 
@@ -69,7 +71,7 @@ export function SaveAddressModal({ visible, onClose, onSave, defaultLabel }: Pro
   const handleSave = () => {
     if (!label.trim()) return;
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
-    onSave({ preset, label: label.trim() });
+    onSave({ preset, label: label.trim(), referencia: referencia.trim() || undefined });
   };
 
   const cardBg = isDark ? theme.backgroundSecondary : theme.backgroundRoot;
@@ -163,6 +165,28 @@ export function SaveAddressModal({ visible, onClose, onSave, defaultLabel }: Pro
                 },
               ]}
               maxLength={32}
+              returnKeyType="next"
+            />
+          </View>
+
+          <View style={styles.inputRow}>
+            <ThemedText style={[styles.inputLabel, { color: theme.textSecondary }]}>
+              Referência (opcional)
+            </ThemedText>
+            <TextInput
+              value={referencia}
+              onChangeText={setReferencia}
+              placeholder="Ex: Portão azul, ao lado da escola"
+              placeholderTextColor={theme.textMuted}
+              style={[
+                styles.input,
+                {
+                  backgroundColor: inputBg,
+                  color: theme.text,
+                  borderColor: theme.border,
+                },
+              ]}
+              maxLength={60}
               returnKeyType="done"
               onSubmitEditing={handleSave}
             />
