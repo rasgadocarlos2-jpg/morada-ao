@@ -7,7 +7,7 @@ Fonte: https://moradaao.com
 ---
 
 AO
-9P4K
++C5G
 
 Angola · 2026
 
@@ -35,7 +35,7 @@ A resposta
 
 ## Um código para cada lugar.
 
-O Morada AO gera um código curto e único — como `AO-9P4K` — vinculado a coordenadas GPS exactas. Sem precisar de rua, sem número de porta.
+O Morada AO dá a cada lugar um código de morada (Plus Code) calculado a partir do GPS, como `6F3M576Q+C5G`, que aponta para uma área de cerca de 3 por 3 metros. No dia a dia lê-se `+C5G Cazenga`. Sem precisar de rua, sem número de porta.
 
 Como funciona
 
