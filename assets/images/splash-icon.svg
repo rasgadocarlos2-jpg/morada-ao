@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <!-- Splash foreground: orange + on transparent, shown over navy backgroundColor. -->
-  <rect x="220" y="85" width="72" height="342" fill="#EA5D1E"/>
-  <rect x="85" y="220" width="342" height="72" fill="#EA5D1E"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g transform="translate(16.4 16.4) scale(2.1)"><path d="M16 3c-5 0-9 4-9 9 0 7 9 17 9 17s9-10 9-17c0-5-4-9-9-9z" fill="#EA5D1E"/><circle cx="16" cy="12" r="3.6" fill="#0D1A2A"/></g></svg>
