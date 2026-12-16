@@ -78,12 +78,48 @@ footer { border-top:1px solid var(--rule); padding:28px 0 40px; font-size:14px; 
 footer .wrap { display:flex; gap:20px; flex-wrap:wrap; justify-content:space-between; }
 footer a { text-decoration:none; } footer nav { display:flex; gap:20px; flex-wrap:wrap; }
 @media (max-width:520px) { .bar nav a.hide-m { display:none; } th { width:44%; } table.wide { display:block; overflow-x:auto; } table.wide th, table.wide td { width:auto; min-width:120px; } }
+
+/* === partilhado com a página inicial === */
+:root{--gutter:max(24px,env(safe-area-inset-left,0px));--gutter-r:max(24px,env(safe-area-inset-right,0px));--mute:#8792A3}
+.nav{position:sticky;top:0;z-index:20;background:#FFFFFF;border-bottom:1px solid var(--rule)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:18px var(--gutter-r) 18px var(--gutter);max-width:1200px;margin:0 auto}
+.nav .wordmark{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);display:inline-flex;align-items:center;text-decoration:none}
+.nav .wordmark .dot{color:var(--orange);margin:0 3px}
+.nav-links{display:flex;gap:32px;font-size:14px;line-height:1.55}
+.nav-links a{color:var(--ink-2);text-decoration:none}
+.nav-links a:hover,.nav-links a[aria-current]{color:var(--ink)}
+@media (max-width:720px){.nav-links{display:none}}
+.wrap,.wrap.wide{max-width:1200px;padding-left:var(--gutter);padding-right:var(--gutter-r)}
+.top .hero{padding:clamp(64px,9vw,112px) 0 clamp(56px,7vw,88px)}
+.top .hero>*{max-width:760px}
+.crumbs,.eyebrow{color:var(--orange);letter-spacing:.2em;font-weight:500;font-size:12px}
+.crumbs a{color:inherit}
+h1{font-weight:700;font-size:clamp(38px,5.6vw,64px);line-height:1.02;letter-spacing:-.025em;margin-top:20px}
+.hero p{color:#B9C2CF}
+h2{font-weight:700;letter-spacing:-.02em}
+main.wrap{padding:clamp(56px,7vw,88px) var(--gutter-r) 112px var(--gutter)}
+main.wrap>*{max-width:720px}
+main.wrap.wide>*{max-width:960px}
+.answer,.note,.box,.cta,.card,.btn,.facts,.copy,.copy button,.asset,.sw,.shots img,.founder img{border-radius:0}
+code,.mono{border-radius:2px}
+footer.footer{border-top:1px solid var(--rule);padding:0;font-size:inherit;color:inherit;background:#FFFFFF}
+.footer .container{max-width:1200px;margin:0 auto;padding:48px var(--gutter-r) 48px var(--gutter);display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:40px;line-height:1.55}
+@media (max-width:720px){.footer .container{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
+.footer .wordmark{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.footer .wordmark .dot{color:var(--orange);margin:0 3px}
+.footer-brand p{margin:16px 0 0;max-width:32ch;color:var(--ink-2);font-size:14px;line-height:1.5}
+.footer h4{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin:0 0 16px;font-weight:500}
+.footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;font-size:14px}
+.footer li{margin:0;color:var(--ink-2)}
+.footer ul a{color:var(--ink-2);text-decoration:none}
+.footer ul a:hover{color:var(--ink)}
+.footer-legal{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--mute)}
 </style>
 </head>
 <body>
+<nav class="nav" aria-label="Principal"><div class="nav-inner"><a href="/" class="wordmark">MORADA<span class="dot">·</span>AO</a><div class="nav-links"><a href="/#sobre">Sobre</a><a href="/#funciona">Como funciona</a><a href="/#quem">Para quem é</a><a href="/#perguntas">Perguntas</a><a href="/blog" aria-current="page">Blog</a><a href="/empresas">Empresas</a><a href="/#descarregar">Descarregar</a></div></div></nav>
 <header class="top">
   <div class="wrap">
-    <div class="bar"><a class="wordmark" href="/">MORADA<span>·</span>AO</a><nav><a class="hide-m" href="/#funciona">Como funciona</a><a href="/blog">Blog</a><a href="/#registo">Avisa-me</a></nav></div>
     <div class="hero">
       <div class="crumbs"><a href="/">INÍCIO</a> · BLOG</div>
       <h1>Blog</h1>
@@ -99,6 +135,37 @@ footer a { text-decoration:none; } footer nav { display:flex; gap:20px; flex-wra
   <a class="btn" href="/#registo">Avisa-me do lançamento</a>
 </div>
 </main>
-<footer><div class="wrap"><span>© 2026 Morada AO · Feito em Angola</span><nav><a href="/">Início</a><a href="/blog">Blog</a><a href="/imprensa">Imprensa</a><a href="/privacidade">Privacidade</a><a href="/termos">Termos</a></nav></div></footer>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-brand">
+      <div class="wordmark">MORADA<span class="dot">·</span>AO</div>
+      <p>Endereçamento digital para Angola. Cada lugar, um código único.</p>
+    </div>
+    <div>
+      <h4>Produto</h4>
+      <ul>
+        <li><a href="/#sobre">Sobre</a></li>
+        <li><a href="/#funciona">Como funciona</a></li>
+        <li><a href="/#quem">Para quem é</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/empresas">Para empresas</a></li>
+        <li><a href="/imprensa">Imprensa</a></li>
+        <li><a href="/en" hreflang="en">English</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/privacidade">Privacidade</a></li>
+        <li><a href="/termos">Termos</a></li>
+        <li><a href="mailto:carlos@moradaao.com">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Morada AO · Todos os direitos reservados</span>
+      <span>Feito em Angola</span>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
