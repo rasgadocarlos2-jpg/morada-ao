@@ -14,7 +14,11 @@ Fonte: https://moradaao.com/blog
 
 Guias práticos para dar a tua morada, receber entregas e encontrar lugares em Angola.
 
-[GUIA · 21 DE NOVEMBRO DE 2026
+[GUIA · 16 DE DEZEMBRO DE 2026
+
+## Código de localização com 11 caracteres: como preencher
+
+O formulário pede o Plus Code no formato XXXXXXXX+XX e não aceita o teu? Vê o formato certo, os erros mais comuns e onde encontrar o código.](https://moradaao.com/blog/codigo-de-localizacao-11-caracteres)[GUIA · 21 DE NOVEMBRO DE 2026
 
 ## Código postal em Angola: o que pôr quando um formulário pede um
 
