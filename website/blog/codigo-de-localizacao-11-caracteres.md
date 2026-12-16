@@ -35,14 +35,14 @@ Só se usam os algarismos de 2 a 9 e as letras C, F, G, H, J, M, P, Q, R, V, W e
 ## Porque o teu código não é aceite
 
 - **Tem 12 caracteres.** 6F3M576Q+2Q3 tem 3 caracteres depois do +. É a versão mais precisa, com cerca de 3 metros. O formulário só quer 2: apaga o último e fica 6F3M576Q+2Q. Continua a ser o teu sítio, com menos precisão.
-- **É um código curto.** 576Q+2Q Luanda ou +2Q3 Cazenga não têm os 8 caracteres do início. Sem eles o código repete-se noutras zonas, por isso o formulário não o aceita.
+- **É um código curto.** 576Q+2Q Luanda ou +2Q3 Cazenga não têm os primeiros caracteres: falta-lhes o início que indica a zona. Sem ele o código repete-se noutras zonas, por isso o formulário não o aceita.
 - **Tem o nome do bairro ou espaços.** Escreve só o código, sem nada antes nem depois.
 - **Tem um carácter que não existe.** Se aparece um 0, um 1, um O ou um I, houve um erro ao copiar. Copia o código em vez de o escrever à mão.
 
 ## Onde encontrar o código completo
 
 - **Na Morada AO:** abre a app no sítio que queres indicar e toca em **Partilhar morada**. A mensagem inclui o código completo, com 3 caracteres depois do +. Para o formulário, apaga o último.
-- **Num código curto que já tens:** só é possível converter se souberes o sítio exato. Pede o código completo a quem to enviou ou gera-o no local.
+- **Num código curto que já tens:** com o nome da cidade (como 576Q+2Q Luanda), o Google Maps encontra o sítio. Para teres o código completo, pede-o a quem to enviou ou gera-o na Morada AO no próprio local. Sem cidade (+2Q3), não há forma segura de saber de que zona se trata.
 
 ## Confirma antes de enviar
 

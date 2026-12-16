@@ -16,6 +16,86 @@ Guias práticos para dar a tua morada, receber entregas e encontrar lugares em A
 
 [GUIA · 16 DE DEZEMBRO DE 2026
 
+## Como encontrar o Plus Code da tua casa no Google Maps
+
+Toca no ponto azul ou larga um pin e copia o código. Vê os passos no Google Maps, como ter mais precisão e quando usar o código completo.](https://moradaao.com/blog/encontrar-plus-code-google-maps)[GUIA · 16 DE DEZEMBRO DE 2026
+
+## Recebeste um Plus Code? Como o abrir no Google Maps
+
+Cola o código na pesquisa do Google Maps. Vê quando basta o código curto, quando juntar a cidade e o que fazer se o pin cair no sítio errado.](https://moradaao.com/blog/pesquisar-plus-code-recebido)[GUIA · 16 DE DEZEMBRO DE 2026
+
+## Plus Codes sem internet: o que funciona e o que não funciona
+
+O código calcula-se no telemóvel e o Google Maps larga o pin mesmo offline. Vê o que precisa de rede: o nome do bairro, as direções e o mapa.](https://moradaao.com/blog/plus-code-sem-internet)[GUIA · 16 DE DEZEMBRO DE 2026
+
+## Como pôr o teu negócio no Google sem nome de rua
+
+O Perfil da Empresa no Google deixa pôr um pin no mapa quando a morada não tem número. Vê como fazer e onde usar o Plus Code do negócio.](https://moradaao.com/blog/negocio-no-google-sem-nome-de-rua)[TÉCNICO · 16 DE DEZEMBRO DE 2026
+
+## Como funciona um Plus Code por dentro
+
+Cada par de caracteres divide a área anterior em 400 partes. Vê como 6F3M576Q+2Q3 vai do continente até à porta, com os tamanhos de cada nível.](https://moradaao.com/blog/como-funciona-um-plus-code)[TÉCNICO · 16 DE DEZEMBRO DE 2026
+
+## Porque é que os Plus Codes não têm vogais
+
+Os Plus Codes usam só 20 caracteres: os algarismos 2 a 9 e as letras CFGHJMPQRVWX. Vê porquê e o que isso muda quando escreves ou ditas um código.](https://moradaao.com/blog/porque-o-plus-code-nao-tem-vogais)[GUIA · 16 DE DEZEMBRO DE 2026
+
+## A história dos Plus Codes, de 2015 até hoje
+
+Do anúncio como projeto aberto em 2015 ao Address Maker e às políticas nacionais de moradas. As datas principais, com as fontes.](https://moradaao.com/blog/historia-dos-plus-codes)[TÉCNICO · 16 DE DEZEMBRO DE 2026
+
+## Plus Code, Geohash, what3words e Mapcode: comparação
+
+Quatro formas de transformar uma posição num código. Comparamos licença, formato, precisão e facilidade de ditar, com o que dizem os estudos.](https://moradaao.com/blog/plus-code-geohash-what3words-mapcode)[CASO · 16 DE DEZEMBRO DE 2026
+
+## Gâmbia: um país inteiro com moradas em Plus Codes
+
+A Gâmbia adotou os Plus Codes no seu sistema nacional de endereçamento digital. Em Kanifing, as moradas servem para o lixo e o imposto predial.](https://moradaao.com/blog/gambia-moradas-plus-codes)[CASO · 16 DE DEZEMBRO DE 2026
+
+## Quénia: Plus Codes para negócios em Kisumu e Vihiga
+
+Dois condados do Quénia assinaram com a Google um piloto de 20 000 moradas cada. Kisumu alargou depois o projeto. Vê o que fizeram.](https://moradaao.com/blog/quenia-plus-codes-kisumu)[CASO · 16 DE DEZEMBRO DE 2026
+
+## África do Sul: moradas digitais para bairros informais
+
+Na África do Sul, organizações comunitárias usam Plus Codes para dar morada a casas em bairros informais. Vê o que se sabe e porque importa.](https://moradaao.com/blog/africa-do-sul-moradas-bairros-informais)[CASO · 16 DE DEZEMBRO DE 2026
+
+## Índia: como uma ONG deu morada aos bairros de Calcutá
+
+A Addressing the Unaddressed percorreu os becos de Calcutá e deu um Plus Code a cada porta. As moradas servem para contas no banco, cartões de eleitor e correio.](https://moradaao.com/blog/india-calcuta-moradas-plus-codes)[CASO · 16 DE DEZEMBRO DE 2026
+
+## Brasil: moradas para favelas e estradas rurais com Plus Codes
+
+Mais de 14 000 moradas numa favela brasileira com o Address Maker, e o programa Rotas Rurais em São Paulo. O caso mais próximo em português.](https://moradaao.com/blog/brasil-favela-moradas-plus-codes)[CASO · 16 DE DEZEMBRO DE 2026
+
+## Nepal: os correios que começaram a usar Plus Codes
+
+Os correios do Nepal fizeram um piloto com Plus Codes em Kathmandu, com regras aprovadas pelo ministério. Um exemplo para operadores postais.](https://moradaao.com/blog/nepal-correios-plus-codes)[GUIA · 16 DE DEZEMBRO DE 2026
+
+## Address Maker: a ferramenta da Google para criar moradas
+
+O Address Maker é uma app gratuita da Google para governos e ONG criarem moradas com Plus Codes. Vê quem pode usar, como funciona e onde já foi usada.](https://moradaao.com/blog/address-maker-google)[GUIA · 16 DE DEZEMBRO DE 2026
+
+## Um Plus Code é uma morada oficial?
+
+Em Angola, não conhecemos nenhuma norma que reconheça o Plus Code como morada oficial. Vê o que isso significa e como outros países fizeram.](https://moradaao.com/blog/plus-code-e-morada-oficial)[ANÁLISE · 16 DE DEZEMBRO DE 2026
+
+## Moradas digitais: o que Angola pode aprender com outros países
+
+Gâmbia, Quénia, Índia, Brasil e Nepal já usam Plus Codes como morada. Juntámos o que funcionou em cada um e o que podia servir a Angola.](https://moradaao.com/blog/angola-o-que-aprender-com-outros-paises)[EMPRESAS · 16 DE DEZEMBRO DE 2026
+
+## Plus Codes nas entregas: o que a Google Maps Platform permite
+
+A Geocoding API, o Place Autocomplete e o Place Details aceitam Plus Codes. Vê o que isso permite numa app de entregas e o que a resposta traz.](https://moradaao.com/blog/plus-codes-entregas-google-maps-platform)[EMPRESAS · 16 DE DEZEMBRO DE 2026
+
+## Como validar um Plus Code no checkout da tua loja online
+
+Com a biblioteca aberta open-location-code, validas o código do cliente, confirmas que fica em Angola e guardas as coordenadas. Exemplo em JavaScript.](https://moradaao.com/blog/validar-plus-code-checkout)[CASO · 16 DE DEZEMBRO DE 2026
+
+## Plus Codes na saúde e no trabalho no terreno
+
+Equipas de saúde usam Plus Codes para encontrar famílias, até em mapas de papel. Vê os casos publicados e o que se pode aplicar em Angola.](https://moradaao.com/blog/plus-codes-saude-trabalho-no-terreno)[GUIA · 16 DE DEZEMBRO DE 2026
+
 ## Código de localização com 11 caracteres: como preencher
 
 O formulário pede o Plus Code no formato XXXXXXXX+XX e não aceita o teu? Vê o formato certo, os erros mais comuns e onde encontrar o código.](https://moradaao.com/blog/codigo-de-localizacao-11-caracteres)[GUIA · 21 DE NOVEMBRO DE 2026

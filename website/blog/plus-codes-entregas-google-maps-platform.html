@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plus Codes nas entregas: o que a Google Maps Platform permite | Morada AO</title>
+<meta name="description" content="A Geocoding API, o Place Autocomplete e o Place Details aceitam Plus Codes. Vê o que isso permite numa app de entregas e o que a resposta traz.">
+<link rel="canonical" href="https://moradaao.com/blog/plus-codes-entregas-google-maps-platform">
+<meta name="theme-color" content="#0D1A2A">
+<meta property="og:title" content="Plus Codes nas entregas: o que a Google Maps Platform permite">
+<meta property="og:description" content="A Geocoding API, o Place Autocomplete e o Place Details aceitam Plus Codes. Vê o que isso permite numa app de entregas e o que a resposta traz.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://moradaao.com/blog/plus-codes-entregas-google-maps-platform">
+<meta property="og:locale" content="pt_AO">
+<meta property="og:site_name" content="Morada AO">
+<meta property="og:image" content="https://moradaao.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://moradaao.com/og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Plus Codes nas entregas: o que a Google Maps Platform permite", "description": "A Geocoding API, o Place Autocomplete e o Place Details aceitam Plus Codes. Vê o que isso permite numa app de entregas e o que a resposta traz.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "inLanguage": "pt-AO", "mainEntityOfPage": "https://moradaao.com/blog/plus-codes-entregas-google-maps-platform", "image": "https://moradaao.com/og.jpg", "author": {"@type": "Organization", "name": "Morada AO", "url": "https://moradaao.com"}, "publisher": {"@type": "Organization", "name": "Morada AO", "logo": {"@type": "ImageObject", "url": "https://moradaao.com/icon-512.png"}}, "citation": ["https://cloud.google.com/blog/products/maps-platform/how-enable-deliveries-people-and-places-without-traditional-addresses/", "https://cloud.google.com/blog/products/maps-platform/introducing-plus-codes-place-autocomplete-place-details-and-geocoding-help-you-serve-users-everywhere", "https://developers.google.com/maps/documentation/geocoding/reference/rest/v4/PlusCode", "https://github.com/google/open-location-code"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "A Google Maps Platform é paga?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, as APIs da Google Maps Platform são pagas por utilização, com as condições que a Google publica. Confirma os preços atuais no site da Google."}}, {"@type": "Question", "name": "Preciso da API para abrir um código no telemóvel do estafeta?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O Google Maps abre o código diretamente na pesquisa."}}, {"@type": "Question", "name": "Que precisão tem o código?", "acceptedAnswer": {"@type": "Answer", "text": "Com 10 caracteres, cerca de 14 metros. Com 11, cerca de 3 metros."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://moradaao.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://moradaao.com/blog"}, {"@type": "ListItem", "position": 3, "name": "Plus Codes nas entregas: o que a Google Maps Platform permite", "item": "https://moradaao.com/blog/plus-codes-entregas-google-maps-platform"}]}</script>
+<style>
+:root { --navy:#0D1A2A; --navy-2:#15283C; --orange:#EA5D1E; --ink:#0D1A2A; --ink-2:#4A5A6E; --rule:#E8E6DF; color-scheme: light;
+  --sans:"Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace; }
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; }
+body { background:#FFFFFF; color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased; }
+a { color:inherit; }
+.top { background:var(--navy); color:#FFFFFF; }
+.wrap { max-width:720px; margin:0 auto; padding:0 24px; }
+.bar { display:flex; justify-content:space-between; align-items:center; height:72px; }
+.wordmark { font-weight:700; font-size:14px; letter-spacing:1.8px; text-decoration:none; }
+.wordmark span { color:var(--orange); margin:0 2px; }
+.bar nav { display:flex; gap:20px; font-size:14px; }
+.bar nav a { color:rgba(255,255,255,.75); text-decoration:none; }
+.hero { padding:36px 0 52px; }
+.crumbs { font-family:var(--mono); font-size:12px; letter-spacing:1.4px; color:rgba(255,255,255,.62); }
+.crumbs a { text-decoration:none; }
+h1 { font-size:clamp(32px,6vw,46px); line-height:1.08; letter-spacing:-.9px; font-weight:800; margin:14px 0 0; }
+.hero p { color:rgba(255,255,255,.78); margin:16px 0 0; font-size:18px; line-height:1.55; }
+.meta { font-family:var(--mono); font-size:12px; color:rgba(255,255,255,.55); margin-top:20px; letter-spacing:.5px; }
+main.wrap { padding:48px 24px 72px; }
+h2 { font-size:25px; line-height:1.2; margin:48px 0 12px; letter-spacing:-.4px; }
+h3 { font-size:19px; margin:28px 0 6px; }
+p, li { color:var(--ink-2); }
+ul, ol { padding-left:22px; } li { margin:8px 0; }
+strong { color:var(--ink); }
+code, .mono { font-family:var(--mono); font-size:.92em; color:var(--ink); background:#F2EFE8; padding:1px 6px; border-radius:6px; }
+.answer { background:var(--navy); color:#FFFFFF; border-radius:20px; padding:22px 24px; }
+.answer .label { font-family:var(--mono); font-size:11px; letter-spacing:2px; color:rgba(255,255,255,.62); }
+.answer p { color:#FFFFFF; margin:8px 0 0; font-size:18px; line-height:1.55; }
+table { width:100%; border-collapse:collapse; margin:16px 0; font-size:15px; }
+th, td { text-align:left; padding:12px 10px; border-bottom:1px solid var(--rule); vertical-align:top; }
+th { color:var(--ink); font-weight:600; width:38%; }
+td { color:var(--ink-2); }
+.note { background:#FAFAF7; border:1px solid var(--rule); border-radius:12px; padding:16px 18px; margin:20px 0; }
+.note p { margin:0; }
+.faq details { border-bottom:1px solid var(--rule); padding:14px 0; }
+.faq summary { cursor:pointer; font-weight:700; color:var(--ink); font-size:17px; }
+.faq details p { margin:10px 0 0; }
+.cta { background:var(--navy); color:#FFFFFF; border-radius:22px; padding:26px 24px; margin-top:56px; }
+.cta h2 { margin:0; color:#FFFFFF; font-size:24px; }
+.cta p { color:rgba(255,255,255,.78); margin:10px 0 18px; }
+.btn { display:inline-flex; align-items:center; gap:8px; background:var(--orange); color:#FFFFFF; font-weight:700; text-decoration:none; padding:14px 20px; border-radius:14px; }
+.sources { font-size:14px; }
+.sources li { color:var(--ink-2); }
+.cards { display:grid; gap:16px; }
+.card { display:block; text-decoration:none; border:1px solid var(--rule); border-radius:20px; padding:22px; transition:border-color .15s; }
+.card:hover { border-color:var(--ink-2); }
+.card .k { font-family:var(--mono); font-size:11px; letter-spacing:1.6px; color:var(--orange); }
+.card h2 { font-size:22px; margin:8px 0 6px; }
+.card p { margin:0; font-size:16px; }
+footer { border-top:1px solid var(--rule); padding:28px 0 40px; font-size:14px; color:var(--ink-2); }
+footer .wrap { display:flex; gap:20px; flex-wrap:wrap; justify-content:space-between; }
+footer a { text-decoration:none; } footer nav { display:flex; gap:20px; flex-wrap:wrap; }
+@media (max-width:520px) { .bar nav a.hide-m { display:none; } th { width:44%; } table.wide { display:block; overflow-x:auto; } table.wide th, table.wide td { width:auto; min-width:120px; } }
+
+/* === partilhado com a página inicial === */
+:root{--gutter:max(24px,env(safe-area-inset-left,0px));--gutter-r:max(24px,env(safe-area-inset-right,0px));--mute:#8792A3}
+.nav{position:sticky;top:0;z-index:20;background:#FFFFFF;border-bottom:1px solid var(--rule)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:18px var(--gutter-r) 18px var(--gutter);max-width:1200px;margin:0 auto}
+.nav .wordmark{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);display:inline-flex;align-items:center;text-decoration:none}
+.nav .wordmark .dot{color:var(--orange);margin:0 3px}
+.nav-links{display:flex;gap:32px;font-size:14px;line-height:1.55}
+.nav-links a{color:var(--ink-2);text-decoration:none}
+.nav-links a:hover,.nav-links a[aria-current]{color:var(--ink)}
+@media (max-width:720px){.nav-links{display:none}}
+.wrap,.wrap.wide{max-width:1200px;padding-left:var(--gutter);padding-right:var(--gutter-r)}
+.top .hero{padding:clamp(64px,9vw,112px) 0 clamp(56px,7vw,88px)}
+.top .hero>*{max-width:760px}
+.crumbs,.eyebrow{color:var(--orange);letter-spacing:.2em;font-weight:500;font-size:12px}
+.crumbs a{color:inherit}
+h1{font-weight:700;font-size:clamp(38px,5.6vw,64px);line-height:1.02;letter-spacing:-.025em;margin-top:20px}
+.hero p{color:#B9C2CF}
+h2{font-weight:700;letter-spacing:-.02em}
+main.wrap{padding:clamp(56px,7vw,88px) var(--gutter-r) 112px var(--gutter)}
+main.wrap>*{max-width:720px}
+main.wrap.wide>*{max-width:960px}
+.answer,.note,.box,.cta,.card,.btn,.facts,.copy,.copy button,.asset,.sw,.shots img,.founder img{border-radius:0}
+code,.mono{border-radius:2px}
+footer.footer{border-top:1px solid var(--rule);padding:0;font-size:inherit;color:inherit;background:#FFFFFF}
+.footer .container{max-width:1200px;margin:0 auto;padding:48px var(--gutter-r) 48px var(--gutter);display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:40px;line-height:1.55}
+@media (max-width:720px){.footer .container{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
+.footer .wordmark{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.footer .wordmark .dot{color:var(--orange);margin:0 3px}
+.footer-brand p{margin:16px 0 0;max-width:32ch;color:var(--ink-2);font-size:14px;line-height:1.5}
+.footer h4{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin:0 0 16px;font-weight:500}
+.footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;font-size:14px}
+.footer li{margin:0;color:var(--ink-2)}
+.footer ul a{color:var(--ink-2);text-decoration:none}
+.footer ul a:hover{color:var(--ink)}
+.footer-legal{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--mute)}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Principal"><div class="nav-inner"><a href="/" class="wordmark">MORADA<span class="dot">·</span>AO</a><div class="nav-links"><a href="/#sobre">Sobre</a><a href="/#funciona">Como funciona</a><a href="/#quem">Para quem é</a><a href="/#perguntas">Perguntas</a><a href="/blog" aria-current="page">Blog</a><a href="/empresas">Empresas</a><a href="/#descarregar">Descarregar</a></div></div></nav>
+<header class="top">
+  <div class="wrap">
+    <div class="hero">
+      <div class="crumbs"><a href="/blog">BLOG</a> · EMPRESAS</div>
+      <h1>Plus Codes nas entregas: o que a Google Maps Platform permite</h1>
+      <p>Para equipas técnicas de lojas online, logística e entregas.</p>
+      <div class="meta">EQUIPA MORADA AO · 16 DE DEZEMBRO DE 2026</div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<div class="answer"><div class="label">RESPOSTA CURTA</div>
+<p>A Google Maps Platform aceita Plus Codes na pesquisa e na geocodificação: um código enviado como morada devolve um resultado completo, com as coordenadas e o código em duas formas, o código global (<span class="mono">6F3M576Q+2Q</span>) e o código composto, com o nome do lugar. O Place Autocomplete e o Place Details também os reconhecem. Segundo a Google, um código típico representa uma área de cerca de 13 por 13 metros.</p></div>
+
+<h2>O que muda numa app de entregas</h2>
+<ul>
+<li><strong>Campo de morada:</strong> o cliente pode escrever o Plus Code e o Place Autocomplete reconhece-o.</li>
+<li><strong>Geocodificação:</strong> o código vira coordenadas sem tradução manual.</li>
+<li><strong>Navegação:</strong> as coordenadas vão diretamente para o Google Maps ou para o sistema de rotas.</li>
+</ul>
+
+<h2>As duas formas do código</h2>
+<table>
+<tr><th>Código global</th><td><span class="mono">6F3M576Q+2Q</span>. Funciona sozinho em qualquer sítio.</td></tr>
+<tr><th>Código composto</th><td><span class="mono">576Q+2Q Luanda</span>. Código curto com o nome de um lugar de referência.</td></tr>
+</table>
+<p>Para guardar na base de dados, usa sempre o código global: não depende de nomes de lugares, que podem mudar.</p>
+
+<h2>Sem a Google Maps Platform</h2>
+<p>Não é obrigatório usar as APIs da Google. O padrão é aberto e há bibliotecas gratuitas para validar e converter códigos no vosso próprio sistema, sem custos por pedido. Vê o guia <a href="/blog/validar-plus-code-checkout">Como validar um Plus Code no checkout</a>.</p>
+
+<h2>A Morada AO para empresas</h2>
+<p>Estamos a preparar uma API para empresas em Angola: código para local, validação no checkout e, mais tarde, moradas confirmadas com indicações de chegada. <a href="/empresas#api">Pede acesso antecipado</a>.</p>
+
+<h2>Perguntas frequentes</h2>
+<div class="faq"><details><summary>A Google Maps Platform é paga?</summary><p>Sim, as APIs da Google Maps Platform são pagas por utilização, com as condições que a Google publica. Confirma os preços atuais no site da Google.</p></details><details><summary>Preciso da API para abrir um código no telemóvel do estafeta?</summary><p>Não. O Google Maps abre o código diretamente na pesquisa.</p></details><details><summary>Que precisão tem o código?</summary><p>Com 10 caracteres, cerca de 14 metros. Com 11, cerca de 3 metros.</p></details></div>
+<h2>Fontes</h2>
+<ul class="sources">
+<li><a href="https://cloud.google.com/blog/products/maps-platform/how-enable-deliveries-people-and-places-without-traditional-addresses/" rel="noopener">Google Cloud: entregas para pessoas e locais sem morada tradicional</a></li>
+<li><a href="https://cloud.google.com/blog/products/maps-platform/introducing-plus-codes-place-autocomplete-place-details-and-geocoding-help-you-serve-users-everywhere" rel="noopener">Google Cloud: Plus Codes no Place Autocomplete, Place Details e Geocoding</a></li>
+<li><a href="https://developers.google.com/maps/documentation/geocoding/reference/rest/v4/PlusCode" rel="noopener">Google Maps Platform: referência do objeto PlusCode</a></li>
+<li><a href="https://github.com/google/open-location-code" rel="noopener">Especificação Open Location Code (GitHub, licença Apache 2.0)</a></li>
+</ul>
+<h2>Também te pode interessar</h2>
+<ul><li><a href="/blog/validar-plus-code-checkout"><strong>Como validar um Plus Code no checkout da tua loja online</strong></a></li><li><a href="/blog/morada-digital-para-negocios"><strong>Morada digital para negócios: como pôr a tua no cartão, no Instagram e no WhatsApp</strong></a></li><li><a href="/blog/entrega-de-comida-sem-nome-de-rua"><strong>Entrega de comida sem nome de rua em Angola</strong></a></li></ul>
+<div class="cta">
+  <h2>Uma morada para cada lugar.</h2>
+  <p>A Morada AO calcula o código do sítio onde estás e partilha-o por WhatsApp ou SMS. Gratuita, em breve na App Store e no Google Play.</p>
+  <a class="btn" href="/#registo">Avisa-me do lançamento</a>
+</div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-brand">
+      <div class="wordmark">MORADA<span class="dot">·</span>AO</div>
+      <p>Endereçamento digital para Angola. Cada lugar, um código único.</p>
+    </div>
+    <div>
+      <h4>Produto</h4>
+      <ul>
+        <li><a href="/#sobre">Sobre</a></li>
+        <li><a href="/#funciona">Como funciona</a></li>
+        <li><a href="/#quem">Para quem é</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/empresas">Para empresas</a></li>
+        <li><a href="/imprensa">Imprensa</a></li>
+        <li><a href="/en" hreflang="en">English</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/privacidade">Privacidade</a></li>
+        <li><a href="/termos">Termos</a></li>
+        <li><a href="mailto:carlosrasgado2005@gmail.com">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Morada AO · Todos os direitos reservados</span>
+      <span>Feito em Angola</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

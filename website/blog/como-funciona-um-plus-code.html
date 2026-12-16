@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Como funciona um Plus Code por dentro | Morada AO</title>
+<meta name="description" content="Cada par de caracteres divide a área anterior em 400 partes. Vê como 6F3M576Q+2Q3 vai do continente até à porta, com os tamanhos de cada nível.">
+<link rel="canonical" href="https://moradaao.com/blog/como-funciona-um-plus-code">
+<meta name="theme-color" content="#0D1A2A">
+<meta property="og:title" content="Como funciona um Plus Code por dentro">
+<meta property="og:description" content="Cada par de caracteres divide a área anterior em 400 partes. Vê como 6F3M576Q+2Q3 vai do continente até à porta, com os tamanhos de cada nível.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://moradaao.com/blog/como-funciona-um-plus-code">
+<meta property="og:locale" content="pt_AO">
+<meta property="og:site_name" content="Morada AO">
+<meta property="og:image" content="https://moradaao.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://moradaao.com/og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Como funciona um Plus Code por dentro", "description": "Cada par de caracteres divide a área anterior em 400 partes. Vê como 6F3M576Q+2Q3 vai do continente até à porta, com os tamanhos de cada nível.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "inLanguage": "pt-AO", "mainEntityOfPage": "https://moradaao.com/blog/como-funciona-um-plus-code", "image": "https://moradaao.com/og.jpg", "author": {"@type": "Organization", "name": "Morada AO", "url": "https://moradaao.com"}, "publisher": {"@type": "Organization", "name": "Morada AO", "logo": {"@type": "ImageObject", "url": "https://moradaao.com/icon-512.png"}}, "citation": ["https://github.com/google/open-location-code", "https://maps.google.com/pluscodes/technology/", "https://opensource.googleblog.com/2015/04/open-location-code-addresses-for.html"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Porque é que o código começa sempre por 6F em Luanda?", "acceptedAnswer": {"@type": "Answer", "text": "Porque os dois primeiros caracteres indicam uma célula de 20 por 20 graus, e Luanda inteira cabe na mesma célula. Em grande parte de Angola o código começa por 6F, 5G, 6G ou 5F, conforme a zona."}}, {"@type": "Question", "name": "Os quadrados têm todos o mesmo tamanho?", "acceptedAnswer": {"@type": "Answer", "text": "Em graus, sim. Em metros, a largura encolhe à medida que te afastas do equador. Em Angola, perto do equador, a diferença é pequena."}}, {"@type": "Question", "name": "Quem inventou os Plus Codes?", "acceptedAnswer": {"@type": "Answer", "text": "A Google publicou o Open Location Code em 2015 como projeto de código aberto. Plus Codes é o nome que a Google usa no Google Maps."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://moradaao.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://moradaao.com/blog"}, {"@type": "ListItem", "position": 3, "name": "Como funciona um Plus Code por dentro", "item": "https://moradaao.com/blog/como-funciona-um-plus-code"}]}</script>
+<style>
+:root { --navy:#0D1A2A; --navy-2:#15283C; --orange:#EA5D1E; --ink:#0D1A2A; --ink-2:#4A5A6E; --rule:#E8E6DF; color-scheme: light;
+  --sans:"Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace; }
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; }
+body { background:#FFFFFF; color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased; }
+a { color:inherit; }
+.top { background:var(--navy); color:#FFFFFF; }
+.wrap { max-width:720px; margin:0 auto; padding:0 24px; }
+.bar { display:flex; justify-content:space-between; align-items:center; height:72px; }
+.wordmark { font-weight:700; font-size:14px; letter-spacing:1.8px; text-decoration:none; }
+.wordmark span { color:var(--orange); margin:0 2px; }
+.bar nav { display:flex; gap:20px; font-size:14px; }
+.bar nav a { color:rgba(255,255,255,.75); text-decoration:none; }
+.hero { padding:36px 0 52px; }
+.crumbs { font-family:var(--mono); font-size:12px; letter-spacing:1.4px; color:rgba(255,255,255,.62); }
+.crumbs a { text-decoration:none; }
+h1 { font-size:clamp(32px,6vw,46px); line-height:1.08; letter-spacing:-.9px; font-weight:800; margin:14px 0 0; }
+.hero p { color:rgba(255,255,255,.78); margin:16px 0 0; font-size:18px; line-height:1.55; }
+.meta { font-family:var(--mono); font-size:12px; color:rgba(255,255,255,.55); margin-top:20px; letter-spacing:.5px; }
+main.wrap { padding:48px 24px 72px; }
+h2 { font-size:25px; line-height:1.2; margin:48px 0 12px; letter-spacing:-.4px; }
+h3 { font-size:19px; margin:28px 0 6px; }
+p, li { color:var(--ink-2); }
+ul, ol { padding-left:22px; } li { margin:8px 0; }
+strong { color:var(--ink); }
+code, .mono { font-family:var(--mono); font-size:.92em; color:var(--ink); background:#F2EFE8; padding:1px 6px; border-radius:6px; }
+.answer { background:var(--navy); color:#FFFFFF; border-radius:20px; padding:22px 24px; }
+.answer .label { font-family:var(--mono); font-size:11px; letter-spacing:2px; color:rgba(255,255,255,.62); }
+.answer p { color:#FFFFFF; margin:8px 0 0; font-size:18px; line-height:1.55; }
+table { width:100%; border-collapse:collapse; margin:16px 0; font-size:15px; }
+th, td { text-align:left; padding:12px 10px; border-bottom:1px solid var(--rule); vertical-align:top; }
+th { color:var(--ink); font-weight:600; width:38%; }
+td { color:var(--ink-2); }
+.note { background:#FAFAF7; border:1px solid var(--rule); border-radius:12px; padding:16px 18px; margin:20px 0; }
+.note p { margin:0; }
+.faq details { border-bottom:1px solid var(--rule); padding:14px 0; }
+.faq summary { cursor:pointer; font-weight:700; color:var(--ink); font-size:17px; }
+.faq details p { margin:10px 0 0; }
+.cta { background:var(--navy); color:#FFFFFF; border-radius:22px; padding:26px 24px; margin-top:56px; }
+.cta h2 { margin:0; color:#FFFFFF; font-size:24px; }
+.cta p { color:rgba(255,255,255,.78); margin:10px 0 18px; }
+.btn { display:inline-flex; align-items:center; gap:8px; background:var(--orange); color:#FFFFFF; font-weight:700; text-decoration:none; padding:14px 20px; border-radius:14px; }
+.sources { font-size:14px; }
+.sources li { color:var(--ink-2); }
+.cards { display:grid; gap:16px; }
+.card { display:block; text-decoration:none; border:1px solid var(--rule); border-radius:20px; padding:22px; transition:border-color .15s; }
+.card:hover { border-color:var(--ink-2); }
+.card .k { font-family:var(--mono); font-size:11px; letter-spacing:1.6px; color:var(--orange); }
+.card h2 { font-size:22px; margin:8px 0 6px; }
+.card p { margin:0; font-size:16px; }
+footer { border-top:1px solid var(--rule); padding:28px 0 40px; font-size:14px; color:var(--ink-2); }
+footer .wrap { display:flex; gap:20px; flex-wrap:wrap; justify-content:space-between; }
+footer a { text-decoration:none; } footer nav { display:flex; gap:20px; flex-wrap:wrap; }
+@media (max-width:520px) { .bar nav a.hide-m { display:none; } th { width:44%; } table.wide { display:block; overflow-x:auto; } table.wide th, table.wide td { width:auto; min-width:120px; } }
+
+/* === partilhado com a página inicial === */
+:root{--gutter:max(24px,env(safe-area-inset-left,0px));--gutter-r:max(24px,env(safe-area-inset-right,0px));--mute:#8792A3}
+.nav{position:sticky;top:0;z-index:20;background:#FFFFFF;border-bottom:1px solid var(--rule)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:18px var(--gutter-r) 18px var(--gutter);max-width:1200px;margin:0 auto}
+.nav .wordmark{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);display:inline-flex;align-items:center;text-decoration:none}
+.nav .wordmark .dot{color:var(--orange);margin:0 3px}
+.nav-links{display:flex;gap:32px;font-size:14px;line-height:1.55}
+.nav-links a{color:var(--ink-2);text-decoration:none}
+.nav-links a:hover,.nav-links a[aria-current]{color:var(--ink)}
+@media (max-width:720px){.nav-links{display:none}}
+.wrap,.wrap.wide{max-width:1200px;padding-left:var(--gutter);padding-right:var(--gutter-r)}
+.top .hero{padding:clamp(64px,9vw,112px) 0 clamp(56px,7vw,88px)}
+.top .hero>*{max-width:760px}
+.crumbs,.eyebrow{color:var(--orange);letter-spacing:.2em;font-weight:500;font-size:12px}
+.crumbs a{color:inherit}
+h1{font-weight:700;font-size:clamp(38px,5.6vw,64px);line-height:1.02;letter-spacing:-.025em;margin-top:20px}
+.hero p{color:#B9C2CF}
+h2{font-weight:700;letter-spacing:-.02em}
+main.wrap{padding:clamp(56px,7vw,88px) var(--gutter-r) 112px var(--gutter)}
+main.wrap>*{max-width:720px}
+main.wrap.wide>*{max-width:960px}
+.answer,.note,.box,.cta,.card,.btn,.facts,.copy,.copy button,.asset,.sw,.shots img,.founder img{border-radius:0}
+code,.mono{border-radius:2px}
+footer.footer{border-top:1px solid var(--rule);padding:0;font-size:inherit;color:inherit;background:#FFFFFF}
+.footer .container{max-width:1200px;margin:0 auto;padding:48px var(--gutter-r) 48px var(--gutter);display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:40px;line-height:1.55}
+@media (max-width:720px){.footer .container{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
+.footer .wordmark{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.footer .wordmark .dot{color:var(--orange);margin:0 3px}
+.footer-brand p{margin:16px 0 0;max-width:32ch;color:var(--ink-2);font-size:14px;line-height:1.5}
+.footer h4{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin:0 0 16px;font-weight:500}
+.footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;font-size:14px}
+.footer li{margin:0;color:var(--ink-2)}
+.footer ul a{color:var(--ink-2);text-decoration:none}
+.footer ul a:hover{color:var(--ink)}
+.footer-legal{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--mute)}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Principal"><div class="nav-inner"><a href="/" class="wordmark">MORADA<span class="dot">·</span>AO</a><div class="nav-links"><a href="/#sobre">Sobre</a><a href="/#funciona">Como funciona</a><a href="/#quem">Para quem é</a><a href="/#perguntas">Perguntas</a><a href="/blog" aria-current="page">Blog</a><a href="/empresas">Empresas</a><a href="/#descarregar">Descarregar</a></div></div></nav>
+<header class="top">
+  <div class="wrap">
+    <div class="hero">
+      <div class="crumbs"><a href="/blog">BLOG</a> · TÉCNICO</div>
+      <h1>Como funciona um Plus Code por dentro</h1>
+      <p>Um Plus Code é uma morada feita de zooms sucessivos sobre a grelha da Terra.</p>
+      <div class="meta">EQUIPA MORADA AO · 16 DE DEZEMBRO DE 2026</div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<div class="answer"><div class="label">RESPOSTA CURTA</div>
+<p>Um Plus Code divide o mundo numa grelha de latitude e longitude. Os dois primeiros caracteres escolhem uma célula de 20 por 20 graus; cada par seguinte divide essa célula em 20 por 20, até chegar a uma área de cerca de 14 metros. Um 11.º carácter, opcional, divide essa área outra vez e baixa para cerca de 3 metros.</p></div>
+
+<h2>Os níveis do código</h2>
+<p>Exemplo: <span class="mono">6F3M576Q+2Q3</span>, um ponto em Luanda. Os tamanhos são a altura aproximada de cada célula.</p>
+<table>
+<tr><th><span class="mono">6F</span></th><td>Cerca de 2 200 km. Uma célula de 20 por 20 graus que inclui Angola.</td></tr>
+<tr><th><span class="mono">6F3M</span></th><td>Cerca de 110 km. Uma célula de 1 grau.</td></tr>
+<tr><th><span class="mono">6F3M57</span></th><td>Cerca de 5,5 km. Um pedaço de cidade.</td></tr>
+<tr><th><span class="mono">6F3M576Q+</span></th><td>Cerca de 275 m. Um quarteirão.</td></tr>
+<tr><th><span class="mono">6F3M576Q+2Q</span></th><td>Cerca de 14 m. Uma casa ou um lote.</td></tr>
+<tr><th><span class="mono">6F3M576Q+2Q3</span></th><td>Cerca de 3 m. A porta.</td></tr>
+</table>
+
+<h2>Latitude e longitude intercaladas</h2>
+<p>Em cada par, o primeiro carácter é da latitude (norte e sul) e o segundo da longitude (este e oeste). Por isso cada par desce um nível nas duas direções ao mesmo tempo.</p>
+
+<h2>Porque o + está ali</h2>
+<p>O sinal + fica sempre depois do 8.º carácter. Serve para reconhecer o código à primeira vista e para saber onde cortar quando se encurta. Os códigos de áreas grandes usam 0 como enchimento, por exemplo <span class="mono">6F3M0000+</span>, mas os códigos que usas para uma casa nunca têm 0.</p>
+
+<h2>O último carácter é diferente</h2>
+<p>Até ao 10.º carácter, cada nível divide a área em 20 por 20. O 11.º divide a área de 14 metros numa grelha de 4 por 5, por isso a precisão passa para cerca de 3 metros. A Morada AO usa sempre este 11.º carácter.</p>
+
+<h2>Um padrão aberto</h2>
+<p>O algoritmo é publicado pela Google com licença Apache 2.0 e há bibliotecas para muitas linguagens. Qualquer sistema pode calcular e ler Plus Codes sem pedir autorização nem pagar.</p>
+
+<h2>Perguntas frequentes</h2>
+<div class="faq"><details><summary>Porque é que o código começa sempre por 6F em Luanda?</summary><p>Porque os dois primeiros caracteres indicam uma célula de 20 por 20 graus, e Luanda inteira cabe na mesma célula. Em grande parte de Angola o código começa por 6F, 5G, 6G ou 5F, conforme a zona.</p></details><details><summary>Os quadrados têm todos o mesmo tamanho?</summary><p>Em graus, sim. Em metros, a largura encolhe à medida que te afastas do equador. Em Angola, perto do equador, a diferença é pequena.</p></details><details><summary>Quem inventou os Plus Codes?</summary><p>A Google publicou o Open Location Code em 2015 como projeto de código aberto. Plus Codes é o nome que a Google usa no Google Maps.</p></details></div>
+<h2>Fontes</h2>
+<ul class="sources">
+<li><a href="https://github.com/google/open-location-code" rel="noopener">Especificação Open Location Code (GitHub, licença Apache 2.0)</a></li>
+<li><a href="https://maps.google.com/pluscodes/technology/" rel="noopener">Google: a tecnologia dos Plus Codes</a></li>
+<li><a href="https://opensource.googleblog.com/2015/04/open-location-code-addresses-for.html" rel="noopener">Google Open Source Blog, abril de 2015: Open Location Code</a></li>
+</ul>
+<h2>Também te pode interessar</h2>
+<ul><li><a href="/blog/o-que-e-um-plus-code"><strong>O que é um Plus Code e como abri-lo no Google Maps</strong></a></li><li><a href="/blog/porque-o-plus-code-nao-tem-vogais"><strong>Porque é que os Plus Codes não têm vogais</strong></a></li><li><a href="/blog/codigo-de-localizacao-11-caracteres"><strong>Código de localização com 11 caracteres: como preencher</strong></a></li></ul>
+<div class="cta">
+  <h2>Uma morada para cada lugar.</h2>
+  <p>A Morada AO calcula o código do sítio onde estás e partilha-o por WhatsApp ou SMS. Gratuita, em breve na App Store e no Google Play.</p>
+  <a class="btn" href="/#registo">Avisa-me do lançamento</a>
+</div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-brand">
+      <div class="wordmark">MORADA<span class="dot">·</span>AO</div>
+      <p>Endereçamento digital para Angola. Cada lugar, um código único.</p>
+    </div>
+    <div>
+      <h4>Produto</h4>
+      <ul>
+        <li><a href="/#sobre">Sobre</a></li>
+        <li><a href="/#funciona">Como funciona</a></li>
+        <li><a href="/#quem">Para quem é</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/empresas">Para empresas</a></li>
+        <li><a href="/imprensa">Imprensa</a></li>
+        <li><a href="/en" hreflang="en">English</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/privacidade">Privacidade</a></li>
+        <li><a href="/termos">Termos</a></li>
+        <li><a href="mailto:carlosrasgado2005@gmail.com">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Morada AO · Todos os direitos reservados</span>
+      <span>Feito em Angola</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
