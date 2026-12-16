@@ -34,7 +34,7 @@ Morada AO is built on Plus Codes, an open standard: free to use, accepted by Goo
 
 ## For businesses
 
-Delivery companies, ride-hailing apps, pharmacies and shops can ask customers for the code at checkout and reach the right door the first time. We offer a pilot at no cost. Details in Portuguese on [Morada AO para empresas](https://moradaao.com/empresas), or write to [carlos@moradaao.com](mailto:carlos@moradaao.com).
+Delivery companies, ride-hailing apps, pharmacies and shops can ask customers for the code at checkout and reach the right door the first time. We offer a pilot at no cost. Details in Portuguese on [Morada AO para empresas](https://moradaao.com/empresas), or write to [carlosrasgado2005@gmail.com](mailto:carlosrasgado2005@gmail.com).
 
 ## Frequently asked questions
 

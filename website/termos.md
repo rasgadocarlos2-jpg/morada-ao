@@ -54,4 +54,4 @@ Podemos atualizar estes termos. A data no topo indica a última versão. Estes t
 
 ## 9. Contacto
 
-Dúvidas ou sugestões: [carlos@moradaao.com](mailto:carlos@moradaao.com).
+Dúvidas ou sugestões: [carlosrasgado2005@gmail.com](mailto:carlosrasgado2005@gmail.com).

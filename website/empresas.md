@@ -57,6 +57,16 @@ Durante algumas semanas, uma parte dos teus clientes envia o código com o pedid
 
 O código é um Plus Code, um padrão aberto. Há bibliotecas gratuitas para JavaScript, Python, Java, Go e outras linguagens, por isso o vosso sistema pode validar e guardar códigos sem depender da Morada AO. Se quiserem ir mais longe, falamos sobre a integração.
 
+## API Morada AO (em preparação)
+
+Estamos a preparar uma API para empresas que querem usar códigos de morada nos seus sistemas. O que planeamos:
+
+- **Código para local:** de um código para coordenadas, bairro e município.
+- **Validação no checkout:** confirmar que o código que o cliente escreveu é válido e fica em Angola.
+- **Moradas confirmadas:** mais tarde, o código com indicações de chegada, como o portão ou um ponto de referência.
+
+Pede acesso antecipado em https://moradaao.com/empresas#api ou por email para carlosrasgado2005@gmail.com.
+
 ## Perguntas frequentes
 
 A parceria tem custos?
@@ -79,4 +89,4 @@ Sim. O Plus Code é um padrão aberto, com bibliotecas gratuitas para várias li
 
 Diz-nos o que fazes e quantas entregas ou visitas tens por semana. Respondemos com uma proposta simples.
 
-[Falar sobre um piloto](mailto:carlos@moradaao.com?subject=Piloto%20Morada%20AO)
+[Falar sobre um piloto](mailto:carlosrasgado2005@gmail.com?subject=Piloto%20Morada%20AO)

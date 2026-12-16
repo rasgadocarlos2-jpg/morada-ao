@@ -3,9 +3,9 @@
   "info": {
     "title": "Morada AO — API pública",
     "version": "1.0.0",
-    "description": "API do site moradaao.com: inscrição na lista de espera da app Morada AO e estado do serviço. Os códigos de morada (Plus Codes) são calculados no telemóvel e não têm API.",
+    "description": "API do site moradaao.com: inscrição na lista de espera da app Morada AO, pedido de acesso antecipado à API para empresas e estado do serviço. Os códigos de morada (Plus Codes) são calculados no telemóvel e ainda não têm API.",
     "contact": {
-      "email": "carlos@moradaao.com",
+      "email": "carlosrasgado2005@gmail.com",
       "url": "https://moradaao.com"
     }
   },
@@ -84,6 +84,55 @@
                 }
               }
             }
+          }
+        }
+      }
+    },
+    "/api/api-acesso": {
+      "post": {
+        "operationId": "pedirAcessoApi",
+        "summary": "Pedir acesso antecipado à API Morada AO para empresas (em preparação)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "organizacao"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email",
+                    "maxLength": 254,
+                    "description": "Email de trabalho de quem pede. Só com o consentimento dessa pessoa."
+                  },
+                  "organizacao": {
+                    "type": "string",
+                    "maxLength": 120,
+                    "description": "Nome da empresa"
+                  },
+                  "uso": {
+                    "type": "string",
+                    "maxLength": 1000,
+                    "description": "Para que a empresa usaria a API"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Pedido recebido"
+          },
+          "400": {
+            "description": "Email inválido ou empresa em falta"
+          },
+          "502": {
+            "description": "Não foi possível registar"
           }
         }
       }

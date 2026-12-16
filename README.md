@@ -117,7 +117,7 @@ Os logótipos e as regras de uso estão em [moradaao.com/imprensa](https://morad
 
 ## Contacto
 
-Carlos Rasgado, fundador: [carlos@moradaao.com](mailto:carlos@moradaao.com)
+Carlos Rasgado, fundador: [carlosrasgado2005@gmail.com](mailto:carlosrasgado2005@gmail.com)
 
 ## Licença
 

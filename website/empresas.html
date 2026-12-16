@@ -116,6 +116,21 @@ footer.footer{border-top:1px solid var(--rule);padding:0;font-size:inherit;color
 .footer ul a{color:var(--ink-2);text-decoration:none}
 .footer ul a:hover{color:var(--ink)}
 .footer-legal{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--mute)}
+
+.api{border:1px solid var(--rule);padding:28px 28px 30px;margin:56px 0 0}
+.api .k{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--orange);font-weight:500}
+.api h2{margin:10px 0 8px}
+.api ul{margin:14px 0 22px}
+.api form{display:grid;gap:12px;margin-top:8px}
+.api label{font-size:14px;font-weight:600;color:var(--ink);display:grid;gap:6px}
+.api input,.api textarea{font:inherit;font-size:15px;color:var(--ink);background:#FFFFFF;border:1px solid #CFCBC0;border-radius:0;padding:12px 14px;width:100%}
+.api textarea{min-height:92px;resize:vertical}
+.api input:focus,.api textarea:focus{outline:2px solid var(--orange);outline-offset:-1px;border-color:var(--orange)}
+.api button{justify-self:start;font:700 15px var(--sans);background:var(--orange);color:#FFFFFF;border:0;border-radius:0;padding:14px 22px;cursor:pointer}
+.api button:disabled{opacity:.6;cursor:default}
+.api .estado{font-size:14px;margin:4px 0 0;min-height:1.4em}
+.api .hp{position:absolute;left:-9999px}
+@media (max-width:520px){.api{padding:22px 18px 24px}}
 </style>
 </head>
 <body>
@@ -158,13 +173,33 @@ footer.footer{border-top:1px solid var(--rule);padding:0;font-size:inherit;color
 <h2>Integração</h2>
 <p>O código é um Plus Code, um padrão aberto. Há bibliotecas gratuitas para JavaScript, Python, Java, Go e outras linguagens, por isso o vosso sistema pode validar e guardar códigos sem depender da Morada AO. Se quiserem ir mais longe, falamos sobre a integração.</p>
 
+<section class="api" id="api" aria-labelledby="api-titulo">
+  <div class="k">EM PREPARAÇÃO</div>
+  <h2 id="api-titulo">API Morada AO</h2>
+  <p>Estamos a preparar uma API para empresas que querem usar códigos de morada nos seus sistemas. O que planeamos:</p>
+  <ul>
+    <li><strong>Código para local:</strong> de um código para coordenadas, bairro e município.</li>
+    <li><strong>Validação no checkout:</strong> confirmar que o código que o cliente escreveu é válido e fica em Angola.</li>
+    <li><strong>Moradas confirmadas:</strong> mais tarde, o código com indicações de chegada, como o portão ou um ponto de referência.</li>
+  </ul>
+  <p>As primeiras empresas a pedir acesso ajudam a decidir o que fazemos primeiro.</p>
+  <form id="form-api" novalidate>
+    <label>Email de trabalho<input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+    <label>Empresa<input type="text" name="organizacao" autocomplete="organization" required maxlength="120"></label>
+    <label>Para que a usarias?<textarea name="uso" maxlength="1000" placeholder="Ex.: validar a morada no checkout da loja online"></textarea></label>
+    <input class="hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">Pedir acesso antecipado</button>
+    <p class="estado" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
 <h2>Perguntas frequentes</h2>
 <div class="faq"><details><summary>A parceria tem custos?</summary><p>O piloto não tem custos para nenhum dos lados: não há pagamentos, licenças nem mensalidades.</p></details><details><summary>Os estafetas ou motoristas precisam da app?</summary><p>Não. O código abre na pesquisa do Google Maps, que a equipa provavelmente já usa.</p></details><details><summary>Funciona fora de Luanda?</summary><p>Sim. O código existe para qualquer ponto de Angola. Só o nome do bairro precisa de internet.</p></details><details><summary>Podemos guardar os códigos no nosso sistema?</summary><p>Sim. O Plus Code é um padrão aberto, com bibliotecas gratuitas para várias linguagens de programação, por isso o vosso sistema pode guardar e validar códigos sem depender de nós.</p></details></div>
 
 <div class="cta">
   <h2>Vamos fazer um piloto?</h2>
   <p>Diz-nos o que fazes e quantas entregas ou visitas tens por semana. Respondemos com uma proposta simples.</p>
-  <a class="btn" href="mailto:carlos@moradaao.com?subject=Piloto%20Morada%20AO">Falar sobre um piloto</a>
+  <a class="btn" href="mailto:carlosrasgado2005@gmail.com?subject=Piloto%20Morada%20AO">Falar sobre um piloto</a>
 </div>
 </main>
 <footer class="footer">
@@ -190,7 +225,7 @@ footer.footer{border-top:1px solid var(--rule);padding:0;font-size:inherit;color
       <ul>
         <li><a href="/privacidade">Privacidade</a></li>
         <li><a href="/termos">Termos</a></li>
-        <li><a href="mailto:carlos@moradaao.com">Contacto</a></li>
+        <li><a href="mailto:carlosrasgado2005@gmail.com">Contacto</a></li>
       </ul>
     </div>
     <div class="footer-legal">
@@ -199,5 +234,21 @@ footer.footer{border-top:1px solid var(--rule);padding:0;font-size:inherit;color
     </div>
   </div>
 </footer>
+<script>
+document.getElementById('form-api').addEventListener('submit', async function (e) {
+  e.preventDefault();
+  var f = e.target, estado = f.querySelector('.estado'), botao = f.querySelector('button');
+  var email = f.email.value.trim(), org = f.organizacao.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { estado.textContent = 'Escreve um email válido.'; f.email.focus(); return; }
+  if (!org) { estado.textContent = 'Escreve o nome da empresa.'; f.organizacao.focus(); return; }
+  botao.disabled = true; estado.textContent = 'A enviar…';
+  try {
+    var r = await fetch('/api/api-acesso', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: email, organizacao: org, uso: f.uso.value, site: f.site.value }) });
+    if (!r.ok) throw new Error();
+    f.reset(); estado.textContent = 'Recebido. Entramos em contacto contigo por email.';
+  } catch (err) { estado.textContent = 'Não foi possível enviar. Tenta outra vez ou escreve para carlosrasgado2005@gmail.com.'; }
+  finally { botao.disabled = false; }
+});
+</script>
 </body>
 </html>
