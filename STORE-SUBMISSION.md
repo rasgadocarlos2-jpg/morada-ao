@@ -12,7 +12,7 @@ Checklist para lançar nas duas lojas.
 - [ ] Firebase configurado ([FIREBASE-SETUP.md](./FIREBASE-SETUP.md))
 - [ ] PostHog configurado ([POSTHOG-SETUP.md](./POSTHOG-SETUP.md))
 - [ ] Política de privacidade **publicada em URL público**
-      (p.ex. `https://rasgadolabs.com/morada-ao/privacy`)
+      (p.ex. `https://moradaao.com/privacy`)
       → copiar [PRIVACY.md](./PRIVACY.md) para o site
 - [ ] Testado em device físico Android + iOS (não só simulador)
 - [ ] Testado em 3G lento (DevTools → Network throttling)
@@ -49,7 +49,7 @@ Checklist para lançar nas duas lojas.
 - [ ] Screenshots mínimo 2, recomendado 8 (phone)
 - [ ] Vídeo YouTube (opcional)
 - [ ] Category: **Maps & Navigation**
-- [ ] Email de contacto: carlos@rasgadolabs.com
+- [ ] Email de contacto: carlosrasgado2005@gmail.com
 - [ ] Privacy policy URL
 
 ### 4. Build & submit
@@ -88,8 +88,8 @@ npx eas submit --profile production --platform android
 - [ ] Keywords (100 chars): `morada,angola,plus code,gps,mapa,localização,entrega,luanda,endereço`
 - [ ] Descrição (ver `store/ios-description.md` abaixo)
 - [ ] Promotional text (170 chars)
-- [ ] Support URL: `https://rasgadolabs.com`
-- [ ] Marketing URL: `https://rasgadolabs.com/morada-ao`
+- [ ] Support URL: `https://moradaao.com`
+- [ ] Marketing URL: `https://moradaao.com`
 - [ ] Privacy policy URL
 - [ ] Screenshots:
   - 6.9" (iPhone 16 Pro Max): mínimo 2, recomendado 6
@@ -98,7 +98,7 @@ npx eas submit --profile production --platform android
 - [ ] App preview vídeo (15-30s, opcional)
 - [ ] Categoria primária: **Navigation**, secundária: **Utilities**
 - [ ] Age rating: 4+
-- [ ] Copyright: `© 2026 Rasgado Labs`
+- [ ] Copyright: `© 2026 PlutoLab`
 
 ### 4. Build & submit
 ```bash
@@ -154,8 +154,7 @@ Depois de abrires uma vez, funciona sem internet.
 
 Feito em Angola com ❤️ para quem precisa.
 
-Dúvidas? carlos@rasgadolabs.com
-Instagram: @rasgadolabs
+Dúvidas? carlosrasgado2005@gmail.com
 ```
 
 ### iOS — Description (similar, até 4000 chars)

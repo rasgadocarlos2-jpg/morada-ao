@@ -48,7 +48,7 @@ Este Código de Conduta aplica-se tanto nos espaços do projeto quanto nos espa�
 
 ## Aplicação
 
-Casos de comportamento abusivo, de assédio ou inaceitável podem ser reportados contactando a equipa do projeto em **carlos@rasgadolabs.com**.
+Casos de comportamento abusivo, de assédio ou inaceitável podem ser reportados contactando a equipa do projeto em **carlosrasgado2005@gmail.com**.
 
 Todas as queixas serão revistas e investigadas, resultando numa resposta considerada necessária e apropriada às circunstâncias. A equipa do projeto é obrigada a manter confidencialidade em relação ao relator de um incidente.
 

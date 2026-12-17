@@ -77,7 +77,7 @@ git clone https://github.com/[teu-username]/[nome-do-projeto].git
 cd [nome-do-projeto]
 
 # 3. Adiciona o repo original como upstream
-git remote add upstream https://github.com/rasgadolabs/[nome-do-projeto].git
+git remote add upstream https://github.com/rasgadocarlos2-jpg/[nome-do-projeto].git
 
 # 4. Cria uma branch para o teu trabalho
 git checkout -b feature/nome-da-feature
@@ -338,9 +338,8 @@ Ao testar ou documentar, usa exemplos angolanos:
 ## 📞 Perguntas?
 
 - **Issues:** [GitHub Issues](../../issues)
-- **Email:** carlos@rasgadolabs.com
-- **Instagram:** [@rasgadolabs](https://instagram.com/rasgadolabs)
-- **Website:** [rasgadolabs.com](https://rasgadolabs.com)
+- **Email:** carlosrasgado2005@gmail.com
+- **GitHub:** [@rasgadocarlos2-jpg](https://github.com/rasgadocarlos2-jpg)
 
 ---
 

@@ -3,7 +3,7 @@
 **Última atualização:** 25 de outubro de 2026
 
 A Morada AO ("nós", "a app") é uma aplicação gratuita desenvolvida pela
-Rasgado Labs para gerar moradas digitais em Angola usando Plus Codes
+PlutoLab para gerar moradas digitais em Angola usando Plus Codes
 (Open Location Code do Google).
 
 Esta política explica que dados a app recolhe, para quê, e os teus direitos.
@@ -66,7 +66,7 @@ Podes:
 - **Desinstalar** a app a qualquer momento — remove todos os dados locais
 - **Revogar** a permissão de localização nas definições do telemóvel
 - **Pedir** que os teus dados anónimos de analytics sejam apagados:
-  escreve para **carlos@rasgadolabs.com**
+  escreve para **carlosrasgado2005@gmail.com**
 
 Ao abrigo do RGPD/GDPR (UE) e da Lei nº 22/11 (Angola — Proteção de Dados
 Pessoais), tens direito a:
@@ -88,15 +88,15 @@ de crianças.
 ## 5. Alterações a esta política
 
 Podemos atualizar esta política. A versão atual estará sempre em
-[rasgadolabs.com/privacy](https://rasgadolabs.com/privacy).
+[moradaao.com/privacy](https://moradaao.com/privacy).
 
 ---
 
 ## 6. Contacto
 
-Rasgado Labs
-Email: **carlos@rasgadolabs.com**
-Instagram: [@rasgadolabs](https://instagram.com/rasgadolabs)
+PlutoLab
+Email: **carlosrasgado2005@gmail.com**
+GitHub: [@rasgadocarlos2-jpg](https://github.com/rasgadocarlos2-jpg)
 
 ---
 

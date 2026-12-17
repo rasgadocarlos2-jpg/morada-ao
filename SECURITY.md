@@ -6,7 +6,7 @@ A segurança é uma prioridade máxima para Morada AO. Se descobrir uma vulnerab
 
 ### Como Reportar
 
-1. **Envie um email** para: `security@rasgadolabs.com`
+1. **Envie um email** para: `carlosrasgado2005@gmail.com`
    - Título: `[SECURITY] Vulnerabilidade encontrada em Morada AO`
    - Descreva a vulnerabilidade em detalhe
    - Incluir passos para reproduzir
@@ -131,7 +131,7 @@ Seguimos:
 
 | Função | Email | GitHub |
 |--------|-------|--------|
-| Security Lead | carlos@rasgadolabs.com | [@rasgadocarlos2-jpg](https://github.com/rasgadocarlos2-jpg) |
+| Security Lead | carlosrasgado2005@gmail.com | [@rasgadocarlos2-jpg](https://github.com/rasgadocarlos2-jpg) |
 
 ---
 
