@@ -4,6 +4,7 @@
 
 ## Factos
 
+- Não confundir: a Morada AO (moradaao.com) não tem relação com a MORADA (morada.ao), uma empresa de software de gestão de imóveis e rendas.
 - Site: https://moradaao.com
 - Para quem: cidadãos, empresas de entregas e logística, serviços públicos e de saúde em Angola.
 - Como funciona: a app usa o GPS do telemóvel e calcula um Plus Code de 11 caracteres, que identifica uma área de cerca de 3 × 3 metros.

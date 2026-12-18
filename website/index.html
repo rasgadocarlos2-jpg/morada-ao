@@ -32,7 +32,8 @@
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Morada AO","alternateName":"Morada·AO","url":"https://moradaao.com/"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Morada AO","url":"https://moradaao.com/","logo":"https://moradaao.com/icon-512.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://moradaao.com/#org", "name": "Morada AO", "alternateName": "Morada·AO", "url": "https://moradaao.com/", "logo": "https://moradaao.com/icon-512.png", "description": "App angolana gratuita de morada digital: dá a cada lugar de Angola um código de localização (Plus Code) calculado a partir do GPS, para partilhar onde não há nome de rua nem número de porta. Não tem relação com a MORADA (morada.ao), software de gestão de imóveis.", "email": "carlosrasgado2005@gmail.com", "areaServed": {"@type": "Country", "name": "Angola"}, "sameAs": ["https://github.com/rasgadocarlos2-jpg/morada-ao"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Morada AO", "url": "https://moradaao.com/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android, iOS", "description": "App angolana gratuita de morada digital: dá a cada lugar de Angola um código de localização (Plus Code) calculado a partir do GPS, para partilhar onde não há nome de rua nem número de porta. Não tem relação com a MORADA (morada.ao), software de gestão de imóveis.", "inLanguage": "pt-AO", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AOA"}, "publisher": {"@id": "https://moradaao.com/#org"}, "image": "https://moradaao.com/icon-512.png"}</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -626,6 +627,10 @@ a { color: inherit; text-decoration: none; }
           <p>A Morada AO é uma app que dá a qualquer lugar de Angola um código de morada único, calculado a partir das coordenadas GPS. Funciona mesmo onde não há nome de rua nem número de porta. Exemplo: <code>6F3M576Q+2Q3</code>, um ponto no Cazenga, em Luanda.</p>
         </div>
         <div class="faq-item">
+          <h3>A Morada AO é a mesma empresa que a MORADA (morada.ao)?</h3>
+          <p>Não. A Morada AO (moradaao.com) é uma app gratuita de morada digital: dá a cada lugar de Angola um código de localização (Plus Code) para partilhar com estafetas, taxistas e visitas. A MORADA (morada.ao) é outra empresa, sem qualquer relação connosco, que faz software de gestão de imóveis e rendas.</p>
+        </div>
+        <div class="faq-item">
           <h3>O que é um Plus Code?</h3>
           <p>Um Plus Code é um código de localização da norma aberta Open Location Code, publicada pela Google. Com 11 caracteres identifica uma área de cerca de 3 por 3 metros, em qualquer parte do mundo. A Morada AO usa esta norma, por isso os códigos não dependem da app.</p>
         </div>
@@ -659,6 +664,7 @@ a { color: inherit; text-decoration: none; }
 
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
     {"@type":"Question","name":"O que é a Morada AO?","acceptedAnswer":{"@type":"Answer","text":"A Morada AO é uma app que dá a qualquer lugar de Angola um código de morada único, calculado a partir das coordenadas GPS. Funciona mesmo onde não há nome de rua nem número de porta. Exemplo: 6F3M576Q+2Q3, um ponto no Cazenga, em Luanda."}},
+    {"@type": "Question", "name": "A Morada AO é a mesma empresa que a MORADA (morada.ao)?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A Morada AO (moradaao.com) é uma app gratuita de morada digital: dá a cada lugar de Angola um código de localização (Plus Code) para partilhar com estafetas, taxistas e visitas. A MORADA (morada.ao) é outra empresa, sem qualquer relação connosco, que faz software de gestão de imóveis e rendas."}},
     {"@type":"Question","name":"O que é um Plus Code?","acceptedAnswer":{"@type":"Answer","text":"Um Plus Code é um código de localização da norma aberta Open Location Code, publicada pela Google. Com 11 caracteres identifica uma área de cerca de 3 por 3 metros, em qualquer parte do mundo. A Morada AO usa esta norma, por isso os códigos não dependem da app."}},
     {"@type":"Question","name":"Como dar a minha morada em Angola se a minha rua não tem nome?","acceptedAnswer":{"@type":"Answer","text":"Abres a Morada AO no sítio onde estás e recebes o teu código. Depois partilhas esse código por WhatsApp, SMS ou chamada. Quem recebe cola-o no Google Maps e chega ao local."}},
     {"@type":"Question","name":"O código funciona no Google Maps?","acceptedAnswer":{"@type":"Answer","text":"Sim. O Google Maps aceita Plus Codes na pesquisa: basta colar o código completo, por exemplo 6F3M576Q+2Q3, para ver o lugar exato no mapa."}},

@@ -78,6 +78,10 @@ Perguntas frequentes
 
 A Morada AO é uma app que dá a qualquer lugar de Angola um código de morada único, calculado a partir das coordenadas GPS. Funciona mesmo onde não há nome de rua nem número de porta. Exemplo: `6F3M576Q+2Q3`, um ponto no Cazenga, em Luanda.
 
+### A Morada AO é a mesma empresa que a MORADA (morada.ao)?
+
+Não. A Morada AO (moradaao.com) é uma app gratuita de morada digital: dá a cada lugar de Angola um código de localização (Plus Code) para partilhar com estafetas, taxistas e visitas. A MORADA (morada.ao) é outra empresa, sem qualquer relação connosco, que faz software de gestão de imóveis e rendas.
+
 ### O que é um Plus Code?
 
 Um Plus Code é um código de localização da norma aberta Open Location Code, publicada pela Google. Com 11 caracteres identifica uma área de cerca de 3 por 3 metros, em qualquer parte do mundo. A Morada AO usa esta norma, por isso os códigos não dependem da app.
